@@ -1,0 +1,830 @@
+list_type,Constituency,Name,Party,Address (Permanent/Local),Phone
+all_members,NA-2 Swat-I,Mr. Amjad Ali Khan,SIC,"PO & Teh Khwaza Khela, Village Babu, Distt. Sawat C-302, Parliament Lodges, Islamabad",0342-9609001
+all_members,NA-3 Swat-II,Mr. Saleem Rehman,SIC,"Ajranj Gul rada No. 03, Mingora, Tehsil Babuzai, District Swat H-406, Parliament Lodges, Islamabad",0333-9279679
+all_members,NA-4 Swat-III,Mr. Sohail Sultan,SIC,"Naseer Khail Syedo Sharif, Tehsil Baozai, District Swat H-08, Parliament Lodges, Islamabad",0347-9398758
+all_members,NA-5 Upper Dir,Sahibzada Sibghatullah,SIC,"Village Kotkay, P.O Sahibabad Tehsil Wari, District Dir Upper KPK H-412, Parliament Lodges, Islamabad",0313-8802230
+all_members,NA-6 Lower Dir-I,Mr. Muhammad Bashir Khan,SIC,"Village Gambir Tehsil Samarbagh, District Lower Dir, KPK J-01, Parliament Lodges, Islamabad",0302-5519355
+all_members,NA-7 Lower Dir-II,Mr. Mehboob Shah,SIC,"Village Kotigrom Bala, District Dir G-307, Parliament Lodges, Islamabad",0300-5704044
+all_members,NA-8 Bajaur,Mr. Mubarak Zeb,IND,"Gaya Serai, Tehsil Salarzai, Bajaur",
+all_members,NA-9 Malakand,Mr. Junaid Akbar,SIC,"Moh: Amjad Shaheed Colony P.O Thana,Thana Jadeed ,Tehsil Batkhela District Malakand. J-411, Parliament Lodges, Islamabad",0300-5845411
+all_members,NA-10 Buner,Mr. Gohar Ali Khan,IND,"Village Daggan District Buner J-308, Parliament Lodges, Islamabad. H.No.14, St#20, F-7/2, Islamaad.",0335-6557531
+all_members,NA-11 Shangla,Mr. Amir Muqam,PML (N),"Chagom P.O Aloch Tehsil Puran District Shangla A-108, Parliament Lodges, Islamabad",0336-5955507
+all_members,NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Pallas Kohistan,Mr. Muhammad Idrees,PML (N),"Charagh Abad, P.O Komila, Dassu, District Kohistan J-112, Parliament Lodges, Islamabad",0340-5040001
+all_members,NA-13 Battagram,Mr. Muhammad Nawaz Khan,SIC,"Village P.O Biari Ayub Khan, Tehsil and District Battagram G-504, Parliament Lodges, Islamabad",0345-9610009
+all_members,NA-14 Mansehra-I,Sardar Muhammad Yousaf Zaman,PML (N),"Sardar House near Post Graduate Collage, Akhtarabad Tehsil and District Mansehra C-201, Parliament Lodges, Islamabad",0315-4813161
+all_members,NA-15 Mansehra-cum-Torghar,Mr. Shahzada Muhammad Gushtasap Khan,SIC,"Sum Elahi Mang, Tehsil & District Mansehra",03125556555
+all_members,NA-16 Abbottabad-I,Mr. Ali Asghar Khan,IND,"Kutchery Road, House No 1, Abbottabad J-312, Parliament Lodges, Islamabad",0300-8565279
+all_members,NA-17 Abbottabad-II,Mr. Ali Khan Jadoon,SIC,"Jadoon House, Mansehra Road Abbottabad A-07, Parliament Lodges, Islamabad",0345-8522234
+all_members,NA-19 Swabi-I,Mr. Asad Qaiser,SIC,"Village Marghuz Tehsil & District Swabi Khyber A-207, Parliament Lodges, Islamabad",0346-3111114
+all_members,NA-20 Swabi-II,Mr. Shahram Khan,SIC,"Mohalla Babikhel, P.O. Khas Tarakai, Tehsil Rezed, District Swabi",0301-8414888
+all_members,NA-21 Mardan-I,Mr. Mujahid Ali,SIC,"Saifoor Abad, Dakkhana Paarhoti Mardan J-04, Parliament Lodges, Islamabad",0313-9453107
+all_members,NA-22 Mardan-II,Mr. Muhammad Atif,SIC,"Fazal Colony Para Moti Bagdad Road Mardan House No. 45, Street # 39, Block F-6/1, Islamabad",
+all_members,NA-23 Mardan-III,Mr. Ali Muhammad Khan,SIC,"Village P.O Mathyan, Tehsil Takht Bhai Mardan KPK G-107, Parliament Lodges, Islamabad",0343-9151109
+all_members,NA-24 Charsadda-I,Malik Anwar Taj,SIC,"Mojalla Daryab Korooma Matta Shabqadar, District Charsada J-03, Parliament Lodges, Islamabad",0333-9444409
+all_members,NA-25 Charsadda-II,Mr. Fazal Muhammad Khan,SIC,"Village P.O Sherabad, Tehsil and District Charsada Family Suite No. 11 Government Hostel Islamabad",0300-8586703
+all_members,NA-26 Mohmand,Mr. Sajid Khan,SIC,"Dak khana Ghulanai, Ghalfe Khaas, Tehsil Haleemzai District Mohmand Agency H-104, Parliament Lodges, Islamabad",0343-9003001
+all_members,NA-27 Khyber,Mr. Muhammad Iqbal Khan,SIC,"Qoom Malib Deen Khel Tapa Omer Khan Khel Kundy Khajori Bara KPK J-509, Parliament Lodges, Islamabad",0333-6003000
+all_members,NA-28 Peshawar-I,Mr. Noor Alam Khan,JUI (P),"Village and Post Office Haryana Payan, Tehsil and District Peshawar C-108, Parliament Lodges, Islamabad",0333-9179662
+all_members,NA-29 Peshawar-II,Mr. Arbab Amir Ayub,SIC,"Bangla Arbab Dak Khana Azman Payan, Mera Kachori, District & Tehsil Peshawar H-407, Parliament Lodges Islamabad",0300-8580888
+all_members,NA-30 Peshawar-III,Ms. Shandana Gulzar Khan,SIC,"Mashogager Budh Bir Peshawar G-404, Parliament Lodges Islamabad",
+all_members,NA-31 Peshawar-IV,Mr. Sher Ali Arbab,SIC,"Nawab Sahib, Tehkal Bala, Tehsil & District Peshawar Family Suite No. 38 Government Hostel Islamabad",0300-8559383
+all_members,NA-32 Peshawar-V,Mr. Asif Khan,SIC,"362 Ashrafia Colony, St-4 Eid Gah Road , Peshawar J-402, Parliament Lodges Islamabad",0321-9141717
+all_members,NA-33 Nowshera-I,Syed Shah Ahad Ali Shah,SIC,"House # 1165, Khushal Colony, Tehsil & District Noshera A-08, Parliament Lodges Islamabad",0334-8939814
+all_members,NA-34 Nowshera-II,Mr. Zulfiqar Ali,SIC,"Mohalla Miana P.O Pabbi Pashtoon Ghari Tehsil Pabbi Distric Noshehra H-307, Parliament Lodges Islamabad",0323-9201620
+all_members,NA-35 Kohat,Mr. Shehryar Khan Afridi,SIC,"Ghari Risaldar, Hangu Road Kohat A-05, Parliament Lodges Islamabad",0300-5275258
+all_members,NA-36 Hangu-cum-Orakzai,Mr. Yousaf Khan,SIC,"Thal Road, District Hangu Qazi Pump A-09, Parliament Lodges Islamabad",0333-9672488
+all_members,NA-37 Kurram,Mr. Hameed Hussain,MWMP,"Sara Gala Kirman District Kurram H-403, Parliament Lodges Islamabad",0302-8582000
+all_members,NA-38 Karak,Mr. Shahid Ahmed,SIC,"Khada Bauda, Tehsil Takhat Nasrati District Karak G-206, Parliament Lodges Islamabad",0345-5917470
+all_members,NA-39 Bannu,Mr. Nasim Ali shah,SIC,AlMarkaz ul lslami Dera Road Ghoriwala District Bannu,0342-2223000
+all_members,NA-40 North Waziristan,Mr. Misbah Uddin,JUI (P),"Eidar Tehsil Meer Ali North Waziristan J-401, Parliament Lodges Islamabad",0319-9064062
+all_members,NA-41 Laki Marwat,Mr. Sher Afzal Khan,SIC,"H-408, Parliament Lodges Islamabad",0312-9885539
+all_members,NA-42 South Waziristan Upper-cum-South Waziristan Lower,Mr. Zubair Khan,SIC,"P.O. Wana Sarki Kot Wana District Waziristan A-04, Parliament Lodges Islamabad",0334-8088828
+all_members,NA-43 Tank-cum-Dera Ismail Khan,Mr. Dawar Khan Kundi,SIC,"Kundi Flour Mills, P.O. Bacha Abad Korai, Tehsil and District D.I Khan j-305, Parliament Lodges Islamabad",0300-5799500
+all_members,NA-44 Dera Ismail Khan-I,Mr. Faisal Amin Khan,SIC,"Al-Amin, College Road, Dera Ismail Khan",03345152307
+all_members,NA-45 Dera Ismail Khan-II,Mr. Fateh Ullah Khan,PPPP,"Mian Khel House near Besahki Ground Circular Road Dl Khan City C-107, Parliament Lodges Islamabad",0333-9916661
+all_members,NA-46 ICT-I,Mr. Anjum Aqeel Khan,PML (N),"Golra Sharif Islamabad G-103, Parliament Lodges Islamabad",0322-5112700
+all_members,NA-47 ICT-II,Mr. Tariq Fazal Chudhary,PML (N),"Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad",0300-8504949
+all_members,NA-48 ICT-II,Raja Khurram Shahzad Nawaz,PML (N),"House No, 648, St. # 70, l-8/3, lslamabad",0336-5006687
+all_members,NA-49 Attock-I,Sheikh Aftab Ahmad,PML (N),"House No, 1579 Mohallah Cantt. Board Office Attock Cantt E-107, Parliament Lodges, Islamabad",0300-5670054
+all_members,NA-50 Attock-II,Malik Sohail Khan,PML (N),"Kamrial Tehsil Pindi ghaib District Attock Family Suite No. 20, Government Hostel, Islamabad",0300-8412841
+all_members,NA-51 Rawalpindi-cum-Murree,Raja Osama Sarwar,PML (N),"P.O Khas, Ghora Gali Tehsil Murree District Rawalpindi J-108, Parliament Lodges, Islamabad",0300-5255111
+all_members,NA-52 Rawalpindi-I,Raja Pervez Ashraf,PPPP,"Sangar House Mohree Raigan, Kauntrilla, Gujar Khan F-202, Parliament Lodges, Islamabad",
+all_members,NA-53 Rawalpindi-II,Raja Qamar Ul Islam,PML (N),"Village Bakhral, Tehsil Kallar Syedan District Rawalpindi Family Suite No. 27, Government Hostel, Islamabad.
+House# 99, Street# 6, Gulaez Housing Scheme Phase 3, Rawalpindi",0300-8557646
+all_members,NA-54 Rawalpindi-III,Mr. Aqeel Malik,PML (N),"Kohistan House, Kohsar Colony G.T Road Texila Rawalpindi H-105, Parliament Lodges, Islamabad",0310-2000063
+all_members,NA-55 Rawalpindi-IV,Mr. Ibrar Ahmed,PML (N),"Hadiya Rusma Khan, Golra Shareef, Islamabad A-10, Parliament Lodges, Islamabad",0321-8507138
+all_members,NA-56 Rawalpindi-V,Mr. Muhammad Hanif Abbasi,PML (N),"H.No,56-E, Satellite Town Rawalpindi H-204, Parliament Lodges, Islamabad",0300-8550132
+all_members,NA-57 Rawalpindi-VI,Mr. Danyal Chaudhary,PML (N),"Chaklala Scheme.3, Wallayat Khan Road, Rawalplindi",0345-8501502
+all_members,NA-58 Chakwal,Maj. (R) Tahir Iqbal,PML (N),"Village Jand Awan, Tehsil & District Chakwal House No.39-A, Street No.1, Shah Allah Ditta, Islamabad",0332-5240106
+all_members,NA-59 Talagang-cum-Chakwal,Sardar Ghulam Abbas,PML (N),"PO Khas, Kot Churdhirian Tehsil Talagang District Chakwal F-206, Parliament Lodges, Islamabad",0333-5818454
+all_members,NA-60 Jhelum-I,Mr. Bilal Azhar Kayani,PML (N),"P.O Khas,Badlote, Tehsil dina District Jhelum A-302, Parliament Lodges, Islamabad",0300-5556627
+all_members,NA-61 Jhelum-II,Chaudhary Farrukh Altaf,PML (N),"H.No. B-14, Civil Line, Jhelum G-205, Parliament Lodges, Islamabad. House No. 129-A, Street No. 10, E-7, Islamabad",0300-8510510
+all_members,NA-62 Gujrat-I,Mr. Mohammad Ilyas Choudhary,PML,"Near Orang Abad Road House No. 352 Mohallah Nai Abadi Sarai Alamgir Distt. Gujrat F-210, Parliament Lodges, Islamabad",0345-8473270
+all_members,NA-63 Gujrat-II,Mr. Hussain Ellahi,PML,"Chaudhry Zahoor Ellahi House Circular Road Gujrat, Tehsil & District Gujrat J-101, Parliament Lodges, Islamabad",0300-0777000
+all_members,NA-64 Gujrat-III,Chaudhry Salik Hussain,PML,"House No.9, Street No.72, F-8/3, Islamabad H-102, Parliament Lodges, Islamabad",0322-3000000
+all_members,NA-65 Gujrat-IV,Choudhary Naseer Ahmed Abbas,PML (N),"Village Sidh, Tehsil Kharian District Gujrat H-309, Parliament Lodges, Islamabad",0300-8528585
+all_members,NA-67 Hafizabad,Ms. Aniqa Mehdi,SIC,"Dak Khan Kalayki Mandi, Village Burj Dare, Tehsil and District Hafizabad A-310, Parliament Lodges, Islamabad",
+all_members,NA-68 Mandi Bahauddin-I,Haji Imtiaz Ahmad Choudhry,SIC,"Karrari wala 16, Chak Tehsil Malikwal, District Mandi Bahauddin E-403, Parliament Lodges, Islamabad",0321-7740017
+all_members,NA-69 Mandi Bahauddin-II,Mr. Nasir Iqbal Bosal,PML (N),"Toba Mank Mian, Bosal, Sakhar Tehsil Malakwal, District Mandi Bahauddin J-410, Parliament Lodges, Islamabad",0301-8455110
+all_members,NA-70 Sialkot-I,Chaudhry Armghan Subhani,PML (N),"Dak Khana Khas Wario Tehsil & Distt. Sialkot H-109, Parliament Lodges, Islamabad",0300-8614123
+all_members,NA-71 Sialkot-II,Khawaja Muhammad Asif,PML (N),"Mahmood Ghaznavi Road House # 118 Sialkot Cantt. F-301, Parliament Lodges, Islamabad",0300-8440640
+all_members,NA-72 Sialkot-III,Mr. Ali Zahid,PML (N),"169-C, Alauddin Road Lahore Cantt. E-108, Parliament Lodges, Islamabad",0301-2417777
+all_members,NA-73 Sialkot-IV,Syeda Nosheen Iftikhar,PML (N),"Village Alo Mahan Tehsil Daska District Sialkot J-205, Parliament Lodges, Islamabad",
+all_members,NA-74 Sialkot-V,Mr. Muhammad Aslam Ghumman,IND,"House # 659, Mohalla Gharbi Samarial District Sialkot F-407, Parliament Lodges, Islamabad",0333-4333333
+all_members,NA-75 Narowal-I,Mr. Anwar-ul-Haq Chaudhary,PML (N),"Norang Abad, Dak Khana Khas Shabar Garh, District Narowal. F-110, Parliament Lodges, Islamabad",0300-7760048
+all_members,NA-76 Narowal-II,Mr. Ahsan Iqbal Chaudhary,PML (N),"lqbal Manzal Jassar Bypass, Narowal House 9, Street # 67, G-6/4, Islamabad",0300-5012345
+all_members,NA-77 Gujranwala-I,Chaudhry Mahmood Bashir Virk,PML (N),"House No. 50-DC Road Gujranwala A-210, Parliament Lodges, Islamabad",0300-6420940
+all_members,NA-78 Gujranwala-II,Mr. Muhammad Mobeen Arif,SIC,"Opposite Wania more Sialkot road usman Colony, Gujranwala. E-401, Parliament Lodges, Islamabad",0322-6570000
+all_members,NA-79 Gujranwala-III,Mr. Zulfiqar Ahmad,PML (N),"Dhing Wali Eminabad, Tehsil Kamoke, District Gujranwala",
+all_members,NA-80 Gujranwala-IV,Mr. Shahid Usman,PML (N),"Street Haji lbrahim Wali , Gulshan abad, Gujranwala J-301, Parliament Lodges, Islamabad",0321-7418483
+all_members,NA-81 Gujranwala-V,Mr. Azhar Qayyum Nahra,PML (N),Nahra House Hafiz Abad Road Nowshera Virkan District Gujranwala,
+all_members,NA-82 Sargodha-I,Mr. Mukhtar Ahmad Malik,PML (N),"Bherth Sherazi Tehsil Bherth District Sargodha G-101, Parliament Lodges, Islamabad",0300-8450392
+all_members,NA-83 Sargodha-II,Mr. Usama Ahmed Mela,SIC,"Dakhana Khas, Mela Tehsil Kot Momin District Sargodha J-403, Parliament Lodges, Islamabad",0327-4980681
+all_members,NA-84 Sargodha-III,Mr. Shafqat Abbas,SIC,"Dak Khana Khas, Chak No. 35, NB Tehsil & District Sargodha. H-305, Parliament Lodges, Islamabad",0300-9750735
+all_members,NA-85 Sargodha-IV,Mr. Zulfiqar Ali Bhatti,PML (N),"Bhatti House, 49 Tail, Bhatti Medical Complex, Sargodha F-306, Parliament Lodges, Islamabad",0300-8603103
+all_members,NA-86 Sargodha-V,Mr. Muhammad Miqdad Ali Khan,SIC,"Muhallah Sardar Mubarak Khan, Tehsil Sahiwal, District Sargodha. J-405, Parliament Lodges, Islamabad",0320-4421444
+all_members,NA-87 Khushab-I,Malik Shakir Bashir Awan,PML (N),"3-A Civil Lines, Jauharabad, District Khushab F-205, Parliament Lodges, Islamabad",0300-6079924
+all_members,NA-88 Khushab-II,Mr. Gul Asghar Khan,IPP,"Mohalla Chaman Abad P.O Khas Adhi Kot Tehsil Noor Pur District Khushab H-405, Parliament Lodges, Islamabad",0300-9800289
+all_members,NA-89 Mianwali-I,Mr. Muhammad Jamal Ahsan Khan,SIC,"Civil Rest House, Isakhel, District Mianwali. J-408, Parliament Lodges, Islamabad.",0301-7804780
+all_members,NA-90 Mianwali-II,Mr. Umair Khan Niazi,SIC,"P.O Musa Khel, Tehsil & District Mianwali G-108, Parliament Lodges, Islamabad",0333-4243175
+all_members,NA-91 Bhakkar-I,Mr. Sana Ullah Khan Mastikhel,SIC,"Masti Khel House Jandawala Tehsil Kaloor Kot District Bhakkar C-303, Parliament Lodges, Islamabad",0321-5614444
+all_members,NA-92 Bhakkar-II,Sardar Rashid Akbar Khan,PML (N),"Nawani House Dak khana Shahani Nawani Tehsil & District Bakhar E-301, Parliament Lodges, Islamabad.",0300-9476680
+all_members,NA-93 Chiniot-I,Mr. Ghulam Muhammad,SIC,"P.O Khas Kanonian wala, Tehsil Laliya District Chinot E-110, Parliament Lodges, Islamabad",0333-9704444
+all_members,NA-94 Chiniot-II,Mr. Qaiser Ahmed Sheikh,PML (N),"Ragiwali Chiniot 188-C, KDA-1, Off Karsaz Road, Karachi G-510, Parliament Lodges, Islamabad.",0333-4092693
+all_members,NA-95 Faisalabad-I,Mr. Ali Afzal Sahi,SIC,"House # 61, V block Phase # 2, DHA, Lahore J-206, Parliament Lodges, Islamabad",0323-7333337
+all_members,NA-97 Faisalabad-III,Mr. Muhammad Saad Ullah,SIC,"Chak No. 455GB, Kanjwani Tehsil Tandlianwala District Faisalabad H-10, Parliament Lodges, Islamabad",0333-7666455
+all_members,NA-98 Faisalabad-IV,Ch. Muhammad Shahbaz Babar,PML (N),"Karmanawali Haweli Sharif abad, P.O Khas, Chak # 467, Tehsil Samandri District Faisalabad. E-103, Parliament Lodges, Islamabad",0300-8220184
+all_members,NA-99 Faisalabad-V,Mr. Umar Farooq,SIC,"Near Imam Baragh, Ward No. 10, DJ kot Faisalabad. J-511, Parliament Lodges, Islamabad",0334-6666434
+all_members,NA-100 Faisalabad-VI,Mr. Nisar Ahmed,SIC,"Chak No 66 JB Dhandhra Airport Chowk Jhang Road, Tehsil Saddar Faisalabad F-411, Parliament Lodges, Islamabad",0300-6621466
+all_members,NA-101 Faisalabad-VII,Rana Atif,SIC,"H. No. 260-C, Madina Town, Officers Colony No. 2, Faisalabad. J-409, Parliament Lodges, Islamabad",0301-6050230
+all_members,NA-102 Faisalabad-VIII,Mr. Changaze Ahmad Khan,SIC,"Chak No. 352 JB District Toba Tek Singh, Tehsil Gojra F-101, Parliament Lodges, Islamabad",0300-8668094
+all_members,NA-103 Faisalabad-IX,Mr. Muhammad Ali Sarfraz,SIC,"Bangla No. 1, St # 6, Mohallah Goro Nanak Pura Faisalabad C-208, Parliament Lodges, Islamabad",0321-4248884
+all_members,NA-105 Toba Tek Singh-I,Mr. Usama Hamza,SIC,"Eid Gah Road, House # 95-P Gujra District Toba Tek Singh. H-207, Parliament Lodges, Islamabad",0300-6552627
+all_members,NA-106 Toba Tek Singh-II,Mr. M Junaid Anwar Chaudhry,PML (N),"Alhabib Factory, Shorkot Road, Toba Tek Singh J-212, Parliament Lodges, Islamabad",0321-4781478
+all_members,NA-107 Toba Tek Singh-III,Mr. Mohammad Riaz Fatyana,SIC,"Fatyana House Kamalia A-209, Parliament Lodges, Islamabad.",0300-9442222
+all_members,NA-108 Jhang-I,Muhammad Mahbob Sultan,SIC,"Dakhana Kas Hazrat Sultan Bahu Tehsil Ahmad Pur Sial District Jhang E-305, Parliament Lodges, Islamabad",0300-4429782
+all_members,NA-109 Jhang-II,Mr. Waqas Akram,SIC,"SSP House Road, Mohallah Civil Line, Jhang F-208, Parliament Lodges, Islamabad",0308-5555300
+all_members,NA-110 Jhang-III,Mr. Muhammad Ameer Sultan,SIC,"Sultan Bahu Tehsil Ahmed Pur District Jhung F-304, Parliament Lodges, Islamabad.",0300-8400061
+all_members,NA-111 Nankana Sahib-I,Mr. Muhammad Arshad Sahi,SIC,"Sahi road sahi Palace Mohala Ghousia ward No. 8, Shah Kot Nankana Sahib C-310, Parliament Lodges, Islamabad.",0300-8657673
+all_members,NA-112 Nankana Sahib-II,Dr. Shezra Mansab Ali Khan Kharal,PML (N),"Kharal House, Mohalla Rai Mansab Ali Khan, Nankana Sahib F-408, Parliament Lodges, Islamabad",
+all_members,NA-113 Sheikhupura-I,Mr. Ahmad Atteeq Anwer,PML (N),"P.O Muridke Nangal Kaswala Tehsil Muridke, District Sheikhupura J-303, Parliament Lodges, Islamabad.",0345-5355522
+all_members,NA-114 Sheikhupura-II,Rana Tanveer Hussain,PML (N),"318, Upper Mall Lahore E-203, Parliament Lodges, Islamabad.",0300-8442255
+all_members,NA-115 Sheikhupura-III,Mr. Khurram Shahzad Virk,SIC,"Mohalla Jhung Road Ahmad Dean Virk Sheikhupura. C-307, Parliament Lodges, Islamabad.",0301-6021111
+all_members,NA-116 Sheikhupura-IV,Mr. Khurram Munawar Manj,SIC,"House # SD 71, Lane-II, Askari V, Gulberg III, Lahore A-205, Parliament Lodges, Islamabad",0321-4449994
+all_members,NA-117 Lahore-I,Mr. Abdul Aleem Khan,IPP,"1-E Phase-8, X-Park view, DHA Lahore Cantt G-407, Parliament Lodges, Islamabad.",0321-4445664
+all_members,NA-118 Lahore-II,Mr. Muhammad Hamza Shahbaz Sharif,PML (N),"180-H Block Model Town Lahore F-211, Parliament Lodges, Islamabad.",0321-8484645
+all_members,NA-119 Lahore-III,Mr. Ali Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-402, Parliament Lodges, Islamabad",0300-4024900
+all_members,NA-120 Lahore-IV,"Sardar Ayaz Sadiq, Speaker National Assembly",PML (N),"90-B Sardar Street, Sardar Trust Eye Hospital, Allama Iqbal Road, Garhi Shahu, Lahore 17, Justice Sardar Iqbal Road, Gulberg-V, Lahore C-202, Parliament Lodges, Islamabad",
+all_members,NA-121 Lahore-V,Mr. Waseem Qadir,PML (N),"60 Chah miran Road Faizbagh Lahore F-402, Parliament Lodges, Islamabad",0321-4097273
+all_members,NA-122 Lahore-VI,Sardar Muhammad Latif Khan Khosa,SIC,"Village Basti Moot Tehsil & District Dera Ghazi Khan C-306, Parliament Lodges, Islamabad.",0304-7777777
+all_members,NA-123 Lahore-VII,Mian Muhammad Shehbaz Sharif,PML (N),"House # 96-H, Model Town, Lahore",
+all_members,NA-124 Lahore-VIII,Rana Mubashar Iqbal,PML (N),P.O Box 4C-27C Khayaban Amin Lahore. 30-B Old MNA Hostel,0300-4007775
+all_members,NA-125 Lahore-IX,Mr. Muhammad Afzal,PML (N),"Samsani Khoi, Johar Town, Lahore. C-203, Parliament Lodges, Islamabad.",
+all_members,NA-126 Lahore-X,Malik Saif-ul-Malook Khokhar,PML (N),"Khokhar Ayub Chowk Expo Center Johar Town Lahore H-202, Parliament Lodges, Islamabad.",0300-8492690
+all_members,NA-127 Lahore-XI,Mr. Attaullah Tarar,PML (N),"456 G-3, Johar Town, Lahore G-201, Parliament Lodges, Islamabad.",0323-4444082
+all_members,NA-128 Lahore-XII,Mr. Mohammad Awn Saqlain,IPP,"23-Ali Block New Garden Town Lahore H-211, Parliament Lodges, Islamabad",0321-5511135
+all_members,NA-129 Lahore-XIII,Mian Muhammad Azhar,SIC,"House No. 183, Mohalla Abubakar Block Garden Town Lahore",0300-1188415
+all_members,NA-130 Lahore-XIV,Mian Muhammad Nawaz Sharif,PML (N),"House No. 180-181 H Model Town Lahore H-306, Parliament Lodges, Islamabad.",
+all_members,NA-131 Kasur-I,Mr. Saad Waseem Sheikh,PML (N),"Main Circular Road Beron Mori Gate, Kasur C-102, Parliament Lodges, Islamabad.",
+all_members,NA-132 Kasur-II,Mr. Rasheed Ahmad Khan,PML (N),"P.O Dostpura, FatehPur, Tehsil & District Kasur. E-106, Parliament Lodges, Islamabad.",032-38566666
+all_members,NA-133 Kasur-III,Mr. Azim-ud-Din Zahid,SIC,"Dera Dr. Azim Lakhi, Depal pur Road Ellahabad, Tehsil & District Kasur.Kasur G-312, Parliament Lodges, Islamabad",0300-4007733
+all_members,NA-134 Kasur-IV,Rana Muhammad Hayat Khan,PML (N),"Gala Mandi Ward # 01, Phool Nagar Tehsil Patoki District Kasur. A-101, Parliament Lodges, Islamabad",0333-4231155
+all_members,NA-135 Okara-I,Mr. Nadeem Abbas,PML (N),"House # 1, D-Block Model Cooperative Housing Society Okara. E-111, Parliament Lodges, Islamabad",0300-6959550
+all_members,NA-136 Okara-II,Mr. Riaz Ul Haq,PML (N),"14-CModel Cooperative Housing Society Okara A-103, Parliament Lodges, Islamabad.",0300-5113380
+all_members,NA-137 Okara-III,Syed Raza Ali Gillani,SIC,"Shah Muqeem House, Hijra Shah Muqeem Tehsil Depalpur District Okara H-311, Parliament Lodges, Islamabad",0321-9555557
+all_members,NA-138 Okara-IV,Mr. Muhammad Mueen Wattoo,PML (N),"Jamal Kot P.O Khas Tehsil Depalpur District Okara J-307, Parliament Lodges, Islamabad",0300-4002334
+all_members,NA-139 Pakpattan-I,Mr. Ahmad Raza Maneka,PML (N),"P.O Pir Ghani District & Tehsil Pak Patan E-304, Parliament Lodges, Islamabad",0300-8452073
+all_members,NA-140 Pakpattan-II,Rana Iradat Sharif Khan,PML (N),"House No. 64, Mohallah Gulshan Iqbal Colony Arif Wala District Pakpatan. H-312, Parliament Lodges, Islamabad",0345-8446949
+all_members,NA-141 Sahiwal-I,Syed Imran Ahmad Shah,PML (N),"Sadaat Manzil Nai Abadi Sahiwal Suit No. 21, old MNA Hostel",0322-7007000
+all_members,NA-142 Sahiwal-II,Mr. Usman Ali,IND,"Anjum Farm P.O Khas Chak No. 87/9L Tehsil and District Sahiwal J-306, Parliament Lodges, Islamabad.",0344-6904000
+all_members,NA-144 Khanewal-I,Mr. Muhammad Raza Hayat Harraj,PML (N),"31-D, New Muslim Town Lahore. J-304, Parliament Lodges, Islamabad",0333-5211786
+all_members,NA-145 Khanewal-II,Mr. Muhammad Khan Daha,PML (N),"Daha House old Khanewal House No. 466 Khanewal E-109, Parliament Lodges, Islamabad",
+all_members,NA-146 Khanewal-III,Mr. Zahoor Hussain Qureshi,IND,"House No. 226, Street No. 4, Upper Mall, Lahore G-203, Parliament Lodges, Islamabad",0345-4444744
+all_members,NA-147 Khanewal-IV,Choudhary Iftikhar Nazir,PML (N),"House # 13, Block # 3, Jahaniyan District Khaniwal. J-404, Parliament Lodges, Islamabad",0342-9111111
+all_members,NA-148 Multan-I,Syed Ali Qasim Gillani,PPPP,"Mohallah Gillani House Gous-ul-Azam Road, Qadirpur Raan Town , Tehsil Multan Saddar District Multan",
+all_members,NA-149 Multan-II,Malik Muhammad Aamir Dogar,SIC,"Gujjar khadda sher shah road House no 503 Multan cantt Tehsil and District Multan E-204, Parliament Lodges, Islamabad",0300-8730786
+all_members,NA-150 Multan-III,Makhdoom Zain Hussain Qureshi,SIC,"Bab Al Qureshi, Doulat Gate Multan A-306, Parliament Lodges, Islamabad",0307-6664466
+all_members,NA-151 Multan-IV,Syed Ali Musa Gilani,PPPP,"Gilani House, House# 1, Mohalla Ghous-ul-Azam Road, Multan A-208, Parliament Lodges, Islamabad",0321-3333122
+all_members,NA-152 Multan-V,Syed Abdul Kadir Gillani,PPPP,"House # 82, St # 18. Phase-III, DHA Lahore. E-306, Parliament Lodges, Islamabad",0321-5711111
+all_members,NA-153 Multan-VI,Rana Muhammad Qasim Noon,PML (N),"Shah Muhammad Ali Wala Basti Mithu Sharki Tehsil Shujabad, Multan. C-407, Parliament Lodges, Islamabad",0323-5741457
+all_members,NA-154 Lodhran-I,Mr. Abdul Rehman Khan Kanju,PML (N),P/O Ameer Pur Sadat Ali Pur Kanju Tehsil Kahror Pacca District Lodhran,
+all_members,NA-155 Lodhran-II,Mr. Khan Muhammad Saddique Khan Baloch,PML (N),"Basti Haweli Naseer Khan P.O Khas, Haweeli Naseer Khan Tehsil and District Lodhran. A-401, Parliament Lodges, Islamabad",0300-9680322
+all_members,NA-156 Vehari-I,Ms. Ayesha Nazir,SIC,"P.O Gaggo, Chak No. 239/ EB, Tehsil Burewala, District Vehari",
+all_members,NA-157 Vehari-II,Mr. Sajid Mehdi,PML (N),"16-Block Borewalla, District Vehari. E-102, Parliament Lodges, Islamabad",0300-8448984
+all_members,NA-158 Vehari-III,Begum Tehmina Daultana,PML (N),"38-B Grain Market Vehari J-201, Parliament Lodges, Islamabad",
+all_members,NA-159 Vehari-IV,Mr. Aurangzeb Khan Khichi,IND,"Dak khana Khas Fidwa Tehsil District Vehari H-303, Parliament Lodges, Islamabad",0300-7729003
+all_members,NA-160 Bahawalnagar-I,Mr. Muhammad Abdul Ghaffar Watto,PML (N),"P/O Mecleod Gunj Khola Mirzeka Tehsil Minchanabad District Bahawalnagar J-508, Parliament Lodges, Islamabad",0300-7580567
+all_members,NA-161 Bahawalnagar-II,Mr. Alam Dad Laleka,PML (N),"Joyia House Haroonabad District Bahawalnagar. J-204, Parliament Lodges, Islamabad",0300-4542094
+all_members,NA-162 Bahawalnagar-III,Mr. Ehsan-ul-Haq Bajwa,PML (N),"Bajwa House 13-G Road Chishtian. J-412, Parliament Lodges, Islamabad",0307-7474174
+all_members,NA-163 Bahawalnagar-IV,Mr. Muhammad Ijaz Ul Haq,PML (Z),"House # 203/70, Albak Rad Chaing Cross westridge 1, Rawalpindi Cantt. A-408, Parliament Lodges, Islamabad",0321-5555552
+all_members,NA-164 Bahawalpur-I,Mian Riaz Hussain Pirzada,PML (N),"Village Sheikhwahan Tehsil Khairpur Tami wali District Bahawalpur H-409, Parliament Lodges, Islamabad",0300-5007649
+all_members,NA-165 Bahawalpur-II,Chaudhry Tariq Bashir Cheema,PML,"House No .35-A Satellite Town Bahawalpur F-111, Parliament Lodges, Islamabad",0345-8776222
+all_members,NA-166 Bahawalpur-III,Makhdoom Syed Sami-ul-Hassan Gillani,PML (N),"Makhdoom House Oposite Gate Boys School Ouch Sharif Tehsil Ahmed Pur, District Bahawalpur E-104, Parliament Lodges, Islamabad.",0300-8689998
+all_members,NA-167 Bahawalpur-IV,Mr. Muhammad Usman Awaisi,PML (N),"Khanq Sharif Dakhana Khas, Bahalpur F-303, Parliament Lodges, Islamabad.",0300-5200890
+all_members,NA-168 Bahawalpur-V,Malik Muhammad Iqbal,PML (N),"Basti Fair Abad Multan Road Bahawalpur F-102, Parliament Lodges, Islamabad",0322-6845555
+all_members,NA-169 Rahim Yar Khan-I,Syed Murtaza Mahmud,PPPP,"House No.101 B, Model Town, Lahore Jamal Din Wali Estate, Sadiqabad, Rahimyar Khan F-106, Parliament Lodges, Islamabad",0333-4112299
+all_members,NA-170 Rahim Yar Khan-II,Mian Ghous Muhammad,SIC,"Basti Mian Muhammad Islam, Chak No. 4-P Jheet Bhutta Tehsil Khan Pur, District Rahim Yar Khan A-404, Parliament Lodges, Islamabad",0300-8677033
+all_members,NA-171 Rahim Yar Khan-III,Makhdoom Tahir Rashid Ud Din,PPPP,Rahim Yar Khan,
+all_members,NA-172 Rahim Yar Khan-IV,Mr. Javaid Iqbal Waraich,SIC,"Dakhana Khas Chak No. 107, P Tehsil & District Rahim Yar Khan. H-404, Parliament Lodges, Islamabad.",0300-8674107
+all_members,NA-173 Rahim Yar Khan-V,Syed Mustafa Mehmood,PPPP,"House No. 101-B, Model Town, Lahore J-110, Parliament Lodges, Islamabad.",0345-4444034
+all_members,NA-174 Rahim Yar Khan-VI,Mr. Muhammad Azhar Khan Leghari,PML (N),"P.O Khas Rahimabad Tehsil Sadiq Abad District Rahim Yar Khan G-305, Parliament Lodges, Islamabad.",0300-8446525
+all_members,NA-176 Muzaffargarh-II,Nawabzada Iftikhar Ahmed Khan Babar,PPPP,"Kothi Nawab Sahib, GT Road, Tehsil and District Muzaffargarh. E-311, Parliament Lodges, Islamabad.",0333-6035503
+all_members,NA-177 Muzaffargarh-III,Mr. Muhammad Moazzam Ali Khan,SIC,"Jatoi House, Circular Road Jatoi City, Tehsil and District Muazffar Garh. C-409, Parliament Lodges, Islamabad.",0300-4444435
+all_members,NA-178 Muzaffargarh-IV,Mr. Aamir Talal Khan,PML (N),"Gopang Bairor circular road near boys degree college Ali pur, District Muzaffar Garh. G-105, Parliament Lodges, Islamabad.",0321-2222174
+all_members,NA-179 Kot Addu-I,Mr. Muhammad Shabbir Ali Qureshi,SIC,"P.O Khas, Sheikh Umar Mushtaq Tehsil Kot Adu Muzafargarh. C-301, Parliament Lodges, Islamabad.",0333-4480025
+all_members,NA-180 Kot Addu-II,Mian Fayyaz Hussain Chajra,SIC,"Chajra House, Near Jhimko Chock, Qasba Gujrat, Teh & Distt. Kot Addu H-103, Parliament Lodges, Islamabad.",0300-6322242
+all_members,NA-181 Layyah-I,Ms. Umber Majeed,SIC,"Ward No. 3, Gulshan Wahid Mohallah Khokhranwala District Layah. J-503, Parliament Lodges, Islamabad.",
+all_members,NA-182 Layyah-II,Mr. Awais Haider Jakhar,SIC,"Jakhar house Multan Road Layyah Tehsil & District Layyah G-210, Parliament Lodges, Islamabad",0300-5256101
+all_members,NA-183 Taunsa,Khawaja Sheraz Mehmood,SIC,"Mohallah Khawaja Tonsa Sharif. F-203, Parliament Lodges, Islamabad",0335-6023866
+all_members,NA-184 D.G.Khan-I,Mr. Abdul Qadir Khan,PML (N),"Bahader Garh House, Chowk Chorhata, Dera Ghazi Khan. H-304, Parliament Lodges, Islamabad",0300-6785499
+all_members,NA-186 D.G.Khan-III,Sardar Awais Ahmad Khan Leghari,PML (N),"BMP Post ander Pahard Fort Minro P.O Khas D.G, Khan",
+all_members,NA-187 Rajanpur-I,Mr. Ammar Ahmad Khan Leghari,PML (N),"BMP Post Andar Sector Pahar P.O khas D.G Khan A-309, Parliament Lodges, Islamabad.",0333-5441111
+all_members,NA-188 Rajanpur-II,Mr. Hafeez-ur-Rehman Khan Drishak,PML (N),"Dreshak House Kot Mithan Tehsil,District Rajanpur E-404, Parliament Lodges, Islamabad",0345-8470333
+all_members,NA-189 Rajanpur-III,Mr. Shamsher Ali Mazari,PML (N),"Khas Rojhan, District Rajanpur G-207, Parliament Lodges, Islamabad",0300-2800000
+all_members,NA-190 Jacobabad,Mr. Aijaz Hussain Jakhrani,PPPP,"Jakhrani House, Mukitarkari Road, Jacobabad Sindh H-302, Parliament Lodges, Islamabad",0300-5551905
+all_members,NA-191 Jacobabad-cum-Kashmore,Mr. Ali Jan Mazari,PPPP,"Mazari House, Colony No. 1, Deramore Kashmore G-409, Parliament Lodges, Islamabad",0333-3377775
+all_members,NA-192 Kashmore-cum-Shikarpur,Mir Shabbir Ali Bijarani,PPPP,"Karam Pur Tehsil Tagrani District Kashmore H-201, Parliament Lodges, Islamabad",0300-2816959
+all_members,NA-193 Shikarpur,Mr. Muhammad Shaharyar Khan Mahar,PPPP,"P.O Khas Wazirabad Taluka Lakhi Dist: Shikarpur A-407, Parliament Lodges, Islamabad",0300-8287103
+all_members,NA-194 Larkana-I,Mr. Bilawal Bhutto Zardari,PPPP,"Naudero House, Neudero Taluka, Ratodero, District Larkana Zardari House St. 19, F-8, Islamabad",
+all_members,NA-195 Larkana-II,Mr. Nazir Ahmed Bhugio,PPPP,"Muhalla Bughio P.O Khas, Gudd Taluka Bakrani District Larkana C-207, Parliament Lodges, Islamabad",0333-2324212
+all_members,NA-196 Kamber Shahdadkot-I,Mr. Khurshed Ahmed Junejo,PPPP,"Village Dhamrah, P.O. Dhamra, Dhamrah Taluka/District Larkana J-203, Parliament Lodges, Islamabad",0300-3412966
+all_members,NA-197 Kamber Shahdadkot-II,Mir Amer Ali Khan Magsi,PPPP,"Sardar Mahallah Jhall Magsi C-104, Parliament Lodges, Islamabad.",0333-2828281
+all_members,NA-198 Ghotki-I,Mr. Khalid Ahmed Khan Lund,PPPP,"Khalid Abad P.O Jarwar Gher kun Mirpur Mathelo District Ghotki. A-104, Parliament Lodges, Islamabad.",0300-0988888
+all_members,NA-199 Ghotki-II,Mr. Ali Gohar Khan Mahar,PPPP,"Village Khan Sarh Sharif P.O Khanpur Mahraj Khan Garh. F-201, Parliament Lodges, Islamabad",0321-7555555
+all_members,NA-200 Sukkur-I,Mr. Nauman Islam Shaikh,PPPP,"H# 416-2C, Mohalla Upper Queens Road Sukkur H-212, Parliament Lodges, Islamabad",0313-7111111
+all_members,NA-201 Sukkur-II,Syed Khursheed Ahmed Shah,PPPP,"Professor Housing Society, Senator Imdad Awan, Raod, Sukkur",0333-7101623
+all_members,NA-202 Khairpur-I,Dr. Nafisa Shah,PPPP,"Jillani Mohallah Khairpur Mir E-212, Parliament Lodges, Islamabad",
+all_members,NA-203 Khairpur-II,Pir Syed Fazal Ali Shah Jillani,PPPP,"Rani Pur P.O Tehsil Sobhodero District Khairpur J-202, Parliament Lodges, Islamabad",0333-5299323
+all_members,NA-204 Khairpur-III,Syed Javed Ali Shah Jillani,PPPP,"Jillani House Khairpur C-406, Parliament Lodges, Islamabad",0301-3008777
+all_members,NA-205 Naushero Feroze-I,Syed Abrar Ali Shah,PPPP,"Syed Mohalla Dak Khana Aqil Shah (Halani) Tehsil Mehrab Pur, District Noshehro Feroz A-205, Parliament Lodges, Islamabad",0300-3235789
+all_members,NA-206 Naushero Feroze-II,Mr. Zulfiqar Ali Behan,PPPP,"P.O. Dheeran Taluka Moro District Noshero Feroze, Sindh C-205, Parliament Lodges, Islamabad",0322-2022225
+all_members,NA-207 Shaheed Benazirabad-I,Ms. Aseefa Bhutto Zardari,PPPP,"House No. 03, Block-01, Zardari House, Housing Society Nawab Shah, District Shaheed Benazirabad Zardari House St # 19, F-8, Islamabad",
+all_members,NA-208 Shaheed Benazirabad-II,"Syed Ghulam Mustafa Shah, Deputy Speaker National Assembly",PPPP,"Syed Mohallah, 12 Mehrabpur, P.O Mehrabpur, Taluka Sakrand, District Shaheed Benazirabad C-103, Parliament Lodges, Islamabad",
+all_members,NA-209 Sanghar-I,Ms. Shazia Marri,PPPP,"Raees Mohalla, Berani, District Sanghar, Sindh E-210, Parliament Lodges, Islamabad",
+all_members,NA-210 Sanghar-II,Mr. Salahuddin Junejo,PPPP,"Village Sanjar Khan Junejo, Daak Khana Tando Adam, Dadi, Taluka Tando Adam, District Sanqhar C-309, Parliament Lodges, Islamabad",0300-8232227
+all_members,NA-211 Mirpurkhas-I,Pir Aftab Hussain Shah Jilani,PPPP,"Mohallah Pir Colony Jilani House Mirpur Khas E-209, Parliament Lodges, Islamabad",0300-5032333
+all_members,NA-212 Mirpurkhas-II,Mir Munawar Ali Talpur,PPPP,"Dakhana Kot Mirs Deh No. 282, Tehsil Kot Ghulam Muhammad, District Mirpurkhas. E-208, Parliament Lodges, Islamabad",0334-0202466
+all_members,NA-213 Umerkot,Saba Talpur,PPPP,"Sindhi Muslim Housing Society, House No.A-110, Qasimabad, District Hyderabad",
+all_members,NA-214 Tharparkar-I,Pir Ameer Ali Shah Jeelani,PPPP,"Dargah Sharif Noor Mohammad Shah P.O Kamaro Sharif, Lakhari Tehsil Tando Allahyar F-109, Parliament Lodges, Islamabad",0300-3003007
+all_members,NA-215 Tharparkar-II,Dr. Mahesh Kumar Malani,PPPP,"Malani House, Brahman Mohalla Mithi, District Thaarparkar J-406, Parliament Lodges, Islamabad.",0333-2645456
+all_members,NA-216 Matiari,Makhdoom Jamil uz Zaman,PPPP,"Makhdoom House Hala, District Matiari, Sindh C-209, Parliament Lodges, Islamabad",0300-0122193
+all_members,NA-217 Tando Allahyar,Mr. Zulfiqar Sattar Bachani,PPPP,"Bachani House Near Sattar Petrol Pump Muhallah Patoli Tando Allahyar Taluka & District Tando Allahyar E-201, Parliament Lodges, Islamabad",0300-8251299
+all_members,NA-218 Hyderabad-I,Syed Hussain Tariq,PPPP,"House No.79-A, Unit 3, Latifabad, Haiderabad J-311, Parliament Lodges, Islamabad",0300-3055166
+all_members,NA-219 Hyderabad-II,Mr. Abdul Aleem Khan,MQM,"House # 106, Block-C, Mohallah Unit No. 37, Latifabad District Hyderabad. E-410, Parliament Lodges, Islamabad",0300-3075540
+all_members,NA-220 Hyderabad-III,Syed Waseem Hussain,MQM,"H # E/425 Muhala Makhi Narayan Das Gali, Faqir Ka Pir, Hyd E-411, Parliament Lodges, Islamabad",0321-3679090
+all_members,NA-221 Tando Muhammad Khan,Syed Naveed Qamar,PPPP,"14-F, Block 4, Kehkashan, Clifton, Karachi. C-305, Parliament Lodges, Islamabad.",0300-5000222
+all_members,NA-222 Badin-I,Mir Ghulam Ali Talpur,PPPP,"Ward No 01 Mohallah Mir, Tando Ghulam Ali Tehsil Matli District Badin J-309, Parliament Lodges, Islamabad",0302-2714747
+all_members,NA-223 Badin-II,Haji Rasool Bux Chandio,PPPP,"Village Haji Sobho Khan Chandio P.O Tando M. Khan, Kodrio Tehsil Tando Ghulam Haider, District T.M Khan. A-110, Parliament Lodges, Islamabad",0300-8377097
+all_members,NA-224 Sujawal,Syed Ayaz Ali Shah Sheerazi,PPPP,"Village Syedpur Taluka and District Sujawal H-203, Parliament Lodges, Islamabad",0300-2400032
+all_members,NA-225 Thatta,Mr. Sadiq Ali Memon,PPPP,"Deh Dhand Shakrani P.O & Tehsil Ghora Bari District Thatha F-204, Parliament Lodges, Islamabad",0300-8285257
+all_members,NA-226 Jamshoro,Malik Asad Sikandar,PPPP,"Mohalla Malik House Kotri, District Jamshoro H-101, Parliament Lodges, Islamabad",0306-0999999
+all_members,NA-227 Dadu-I,Mr. Irfan Ali Leghari,PPPP,"Kot Village Parya P.O Seeta Road Baghana Tehsil KN Shah, District Dadu G-104, Parliament Lodges, Islamabad",0345-3858178
+all_members,NA-228 Dadu-II,Mr. Rafiq Ahmed Jamali,PPPP,"P.O Bhawalpur, Tehsil Johi District Dadu A-203, Parliament Lodges, Islamabad",0337-8651786
+all_members,NA-229 Malir-I,Jam Abdul Karim Bijar,PPPP,"Jam Murad Ali Khan Jokhio Goth house No. 23 dahkana Murad Memon Goth Tehsil, District Malir Karachi G-107, Parliament Lodges, Islamabad",0345-4502010
+all_members,NA-230 Malir-II,Syed Rafiullah,PPPP,"House No. 647, Street No. 16, Askari 5, Malir Cantt Gujro, Karachi G-303, Parliament Lodges, Islamabad",0315-3511721
+all_members,NA-231 Malir-III,Mr. Abdul Hakeem Baloch,PPPP,"C-60 Tipu Sultan Society Opposite Malir Cantt Karachi Family Suite No.31, Govt. Hostel, Islamabad",0302-2645830
+all_members,NA-232 Korangi Karachi-I,Ms. Aasia Ishaque Siddiqui,MQM,"House# 22/46 area Model Colony Karachi A-410, Parliament Lodges, Islamabad",
+all_members,NA-233 Korangi Karachi-II,Mr. Muhammad Jawed Hanif Khan,MQM,"House No. F-50/1 Block-4, Mohalla Clifiten Karachi. J-502, Parliament Lodges, Islamabad.",0334-3471190
+all_members,NA-234 Korangi Karachi-III,Mr. Muhammad Moin Aamer Pirzada,MQM,"House No.A-86, Block 9, Area Yaseen Abad, Federal B Area, Karachi Central F-S. # 44, Government Hostel, Islamabad",0300-8212822
+all_members,NA-235 Karachi East-I,Mr. Muhammad Iqbal Khan,MQM,"House # E-56, Block-7 Mohalla Gulshan Iqbal, Karachi F-S. # 28, Government Hostel, Islamabad.",0345-2210445
+all_members,NA-236 Karachi East-II,Mr. Hassaan Sabir,MQM,"H# A-34, Block-2, Gulistan-e-Johar, Karachi East F.S # 26, Government Hostel, Islamabad",0301-8200800
+all_members,NA-237 Karachi East-III,Mr. Asad Alam Niazi,PPPP,"Dak Khana Khas, Ahmed Khan Wala Tehsil & District Mianwali J-512, Parliament Lodges, Islamabad",0300-8281313
+all_members,NA-238 Karachi East-IV,Mr. Sadiq Iftikhar,MQM,"House # 118, St. # 28 Khayaban Rahat Phase- V DHA Kharachi H-301, Parliament Lodges, Islamabad",0322-9056666
+all_members,NA-239 Karachi South-I,Sardar Nabil Ahmed Gabol,PPPP,"Goth Sardar Nabil Gabol P.O Taku Baran Thana Bolan Khan, District Jamshoro. C-204, Parliament Lodges, Islamabad",0321-5555246
+all_members,NA-240 Karachi South-II,Mr. Arshad Abdullah Vohra,MQM,"House No. 79, St. # 7, Khayaban E DHA Phase-VI",0300-8223331
+all_members,NA-241 Karachi South-III,Mirza Ikhtiar Baig,PPPP,"House # 73, St. # 24, Khayaban Muslim Phase-6 DHA Karachi H-210, Parliament Lodges, Islamabad",0321-8229373
+all_members,NA-242 Karachi Keamari-I,Syed Mustufa Kamal,MQM,"H. No,75 Street 32 Khayaban Sahar Phase 5 Extension DHA Clifton Cant Tahsil/District Karachi South A-102, Parliament Lodges, Islamabad.",0300-8213378
+all_members,NA-243 Karachi Keamari-II,Mr. Abdul Qadir Patel,PPPP,"C-1/IV Maymar Lake view appartments Clifton Block-5, Karachi. Government Hostel Old No. 16.",
+all_members,NA-244 Karachi West-I,Dr. Muhammad Farooq Sattar,MQM,"House # 268, Pir Ilahi Baksh (PIB) Colony Karachi F-308, Parliament Lodges, Islamabad",0300-5012990
+all_members,NA-245 Karachi West-II,Syed Hafeezuddin,MQM,"Tipu Sultan Road House # 247, Mohallah M. Ali Society Karachi Family Suite No. 41, Government Hostel, Islamabad",0300-8229870
+all_members,NA-246 Karachi West-III,Syed Amin-ul-Haque,MQM,"A-26 Roshen Bagh Block 19, F-B Area Karachi. J-501, Parliament Lodges, Islamabad",0300-3643517
+all_members,NA-247 Karachi Central-I,Khawaja Izhar-ul-Hassan,MQM,"House no. R-422, Sector 15-A-3 Bufferzone, North Karachi E-408, Parliament Lodges, Islamabad",0301-8263052
+all_members,NA-248 Karachi Central-II,Dr. Khalid Maqbool Siddiqui,MQM,"House No. 301, Block 8, F.B, Area, Karachi G-109, Parliament Lodges, Islamabad",0333-2289099
+all_members,NA-249 Karachi Central-III,Mr. Ahmed Saleem Siddiqui,MQM,"House No. 9/955, Mohallah Liaqatabad Karachi G-406, Parliament Lodges, Islamabad",0345-3086141
+all_members,NA-250 Karachi Central-IV,Mr. Farhan Chishti,MQM,"House No. B-12, Block M. Mohallah Lunba Apartment North Nazimabad Karachi Family Suite No. 40, Government Hostel, Islamabad",0333-2222822
+all_members,NA-251 Sherani-cum-Zhob-cum-Killa Saifullah,Sayed Sami Ullah,JUI (P),"Mohallah Shamsudin St.# 3, Tehsil & District Zhob F-S. # 25, Government Hostel, Islamabad",0331-9747245
+all_members,NA-252 Musa Khail-cum-Barkhan-cum-Loralai-cum-Dukki,Sardar Muhammad Yaqoob Khan Nasar,PML (N),"House No. 40 Street No, 27 Sector F-10/1 islamabad E-412, Parliament Lodges, Islamabad",0333-7777757
+all_members,NA-253 Ziarat-cum-Harnai-cum-Sibi-cum-Kohlu-cum-Dera Bugti,Mian Khan Bugti,PML (N),"P.O Box Mat, Sui, Thoni, Tehsil Sui, District Dera Bugti G-410, Parliament Lodges, Islamabad",0345-8888779
+all_members,NA-254 Jhal Magsi-cum-Kachhi-cum-Naseerabad,Mr. Khalid Hussain Magsi,BAP,"Mohalla Khalid Magsi, P.O Jhal Magsi, District Jhal Magsi G-304, Parliament Lodges, Islamabad",0334-8385566
+all_members,NA-255 Shobat Pur-cum-Jaffarabad-cum-Usta Muhammad-cum-Naseerabad,Mir Khan Muhammad Jamali,PML (N),"Khan Garh Jamall, Mohallah Ward No. 24 Dera Allah Yar, Tehsil Jhat Phat, District Jaferabad H-308, Parliament Lodges, Islamabad",0347-2527590
+all_members,NA-256 Khuzdar,Mr. Muhammad Akhtar Mengal,BNP,"Mohalla Sardari Shahar District Khuzdar. J-209, Parliament Lodges, Islamabad",0336-9114111
+all_members,NA-257 Hub-cum-Lasbela-cum-Awaran,Mr. Jam Kamal Khan,PML (N),"Khaiban E Ameer Khusro Phase # 7, Extention DHA House No. 18, Karachi E-409, Parliament Lodges, Islamabad",0345-2388063
+all_members,NA-258 Panjgur-cum-Kech,Mr. Pullain Baloch,NP,"Tasp Tehsil & District Panjgoor. J-107, Parliament Lodges, Islamabad",
+all_members,NA-259 Lech-cum-Gawadar,Malik Shah,PPPP,"P.O Khas, Lashkar Aab Tehsil Walbandin, District Chaghi E-312, Parliament Lodges, Islamabad",0333-7819191
+all_members,NA-260 Chagai-cum-Nushki-cum-Kharan-cum-Washuk,Mr. Mohammad Usman Badini,JUI (P),"Mohalla Badini, Noshaki E-101, Parliament Lodges, Islamabad",0333-8110008
+all_members,NA-261 Surab-cum-Kalat-cum-Mastung,Moulana Abdul Ghafoor Haideri,JUI (P),"Mohalla Kohing, Kalat G-211, Parliament Lodges, Islamabad",0300-8529908
+all_members,NA-262 Quetta-I,Mr. Adil Khan Bazai,IND,"Mohalla Bazai Qila Airport Road Quetta F-S34, MNA Hostel",0300-3883353
+all_members,NA-263 Quetta-II,Haji Jamal Shah Kakar,PML (N),"P.O Zob Shahab Zai, Tehsil & District Zob Government Hostel No. 15",0300-5556614
+all_members,NA-264 Quetta-III,Nawabzada Mir Jamal Khan Raisani,PPPP,"Muhallah Raisani House Raisani Road Quetta E-406, Parliament Lodges, Islamabad",0333-8000079
+all_members,NA-265 Pishin,Moulana Fazl-ur-Rahman,JUI (P),"Muhala Shehbazkhel Dakkhana Abdul Khel Tehsil Pahar Pur District Dera lsmail Khan G-209, Parliament Lodges, Islamabad.",0300-8506684
+all_members,NA-266 Killa Abdullah-cum-Chaman,Mr. Mehmood Khan Achakzai,PKMAP,"Inayat Ullah Karez Gulistan A-304, Parliament Lodges, Islamabad
+House No. 3/A Park Road, F-8/1, Islamabad",0300-3808061
+all_members,Ms. Shaista Khan,PML (N),"P.O Khula Butt Town Ship Jutti Pind, Tehsil & District Haripur Family Suite Postal Adress No. 05, Government Hostel, Islamabad",,
+all_members,Shahida Begum,JUI (P),"Mohalla Syed Khel Lucky Marwat G-208, Parliament Lodges, Islamabad",,
+all_members,Ms. Ghazala Anjum,PML (N),"Rathini Koghuzi Lower Chitral Family Suite No. 46, Government Hostel, Islamabad",,
+all_members,Ms. Shaheen,PML (N),"Tora Banda, P.O Palo Dehri, Tehsil Rustam, District Mardan Family Suite No. 02, Government Hostel, Islamabad.",,
+all_members,Ms. Naeema Kishwar Khan,JUI (P),"Gujar Gari Mardan J-105, Parliament Lodges, Islamabad",,
+all_members,Ms. Asma Arbab Alamgir,PPPP,"Arbab House, University Road Jhangirabad Tehkal Bala, Pesawar Arbab House No. 2, Street No. 26, Parveen Shakir Road F-7/2, Islamabad",,
+all_members,Ms. Naima Kanwal,PPPP,"Muslim Abad, Post Office, Saeed Abad, Dera Ismail Khan Family Suite No. 14, Government Hostel, Islamabad",,
+all_members,Ms. Samar Haroon Bilour,PML (N),"House No. 151, Bilour Town, P/O Yaka Toot, Mohallah Saleem Abad, Peshawar",,
+all_members,Ms. Saeeda Jamshid,PML (N),"Sha Melat Zarefy, Shergarh, Tehsil Takht Bhai, District Mardan",,
+all_members,Ms. Tahira Aurangzeb,PML (N),"House No. DD/46, Mohallah Shamsabad Murree Road Rawalpindi A-303, Parliament Lodges, Islamabad",,
+all_members,Ms. Shaista Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-404, Parliament Lodges, Islamabad",,
+all_members,Ms. Muneeba Iqbal,PML (N),"House V, P.O Rasoolpur Tarer District Hafizabad. H-310, Parliament Lodges, Islamabad",,
+all_members,Ms. Nuzhat Sadiq,PML (N),"12-Egerton Road, Lahore House # 213, St. # 33, F-10/1 Islamabad.",,
+all_members,Ms. Musarrat Asif Khawaja,PML (N),"Mehmood Ghaznavi Road House # 118, Sialkot Cantt. F-302, Parliament Lodges, Islamabad.",,
+all_members,Ms. Seema Mohi ud Din Jameeli,PML (N),"House # 406, St # 34, I-8/2, Islamabad F-105, Parliament Lodges, Islamabad",,
+all_members,Ms. Shaza Fatima Khawaja,PML (N),"118-Mehmood Ghaznavi Road, Sialkot Cantt. A-409, Parliament Lodges, Islamabad",,
+all_members,Ms. Romina Khurshid Alam,PML (N),"Romina K. Alam C/o Tanvir K. Alam Islam Colony Gali No. 1, Sialkot Road, Gujrat F-309, Parliament Lodges, Islamabad",,
+all_members,Ms. Wajiha Qamar,PML (N),"Daira Javed Qamar, Mohallah Abkari, Shakkar Garh, District Narowal G-301, Parliament Lodges, Islamabad",,
+all_members,Ms. Zeb Jaffar,PML (N),"House # 16, St. # 60, F6/3, Islamabad Family Suite No. 35, Government Hostel, Islamabad",,
+all_members,Ms. Kiran lmran Dar,PML (N),"St. # 14, Fateh Sher Road Mozang. J-302, Parliament Lodges, Islamabad",,
+all_members,Ms. Zahra Wadood Fatemi,PML (N),"H. No. 2, Hussain Road, Bani Gala, Islamabad J-310, Parliament Lodges, Islamabad",,
+all_members,Ms. Asia Naz Tanoli,PML (N),"Lala Rukh Colony Eid Gah Road, House # 111-B Wah Cantt. Tehsil Taxila District Rawalpindi.",,
+all_members,Ms. Saba Sadiq,PML (N),"House # 187, Mohallah Gulshan block Alam Iqbal Town, Lahore. H-411, Parliament Lodges, Islamabad",,
+all_members,Ms. Farah Naz Akbar,PML (N),"Baigo Khal, Dak Khana Khas, Lucki Marwat J-210, Parliament Lodges, Islamabad",,
+all_members,Ms. Shahnaz Saleem Malik,PML (N),"House # 02, Block-B, Khayaban-E, Serwar, DG Khan F-103, Parliament Lodgs, Islamabad",,
+all_members,Ms. Hina Rabbani Khar,PPPP,"House No.27, Falcon Enclave, Tufail Road, Lahore Cantt. F-312, Parliament Lodges, Islamabad",,
+all_members,Ms. Munaza Hassan,IPP,"Dera Taj Shahbedian Road Lahore F-404, Parliament Lodges, Islamabad",,
+all_members,Ms. Farakh Khan,PML,"House No. 21, St. # 30 F/8-1 Islamabad House # 21, St. # 30 F-8/1, Islamabad",,
+all_members,Ms. Zainab Mehmood Baloch,PML (N),"House No.122, Block C-1, Sector A Engineers Town, Defence Road, Lahore",,
+all_members,Ms. Samina Khalid Ghurki,PPPP,"House No. 17/1 Block J, Phase 1, Defence Housing Authority Lahore Cantt District Lahore C-105, Parliament Lodges, Islamabad",,
+all_members,Ms. Natasha Daultana,PPPP,"Dera Natasha Daultana, Luddan, District Vehari H-106, Parliament Lodges, Islamabad",,
+all_members,Ms. Tamkeen Akhtar Niazi,PML (N),"Mohalla Chah Khan Bahadar Sultan Khan, balo Khail Road Mianwali House No. 240, St 54, I-8/3 Islamabad",,
+all_members,Ms. Saira Tarar,PML (N),"P. O Khas, Kolo Tarar Tehsil & District Hafizabad J-211, Parliament Lodges, Islamabad",,
+all_members,Ms. Huma Akhtar Chughtai,PML (N),"House No.18, Range Road, Westridge-III, Rawalpindi Cantt.",,
+all_members,Ms. Mah Jabeen Khan Abbasi,PML (N),Dak Khana Anayati Sardar Pur Tehsil Khairpur District Bahawalpur,,
+all_members,Ms. Gulnaz Shahzadi,PML (N),"Dubarji Mallian Dak Khana Fateh Garh, Daska Road Sialkot G-102, Parliament Lodges, Islamabad",,
+all_members,Ms. Shamaila Rana,PML (N),"House # E-504, Street # 2, Mohalla Nadrabad Badian Road Lahore Cantt.",,
+all_members,Ms. Shazia Farid,PML (N),"Mohallah Cheema Aroop Dak Khana Khas Tehsil & District Gujranwala Family Suite No. 29, Government Hostel, Islamabad",,
+all_members,Ms. Syeda Amnah Batool,PML (N),"House # 337, Sector A, Street # 8, DA Phase # 6, Lahore",,
+all_members,Ms Rabia Naseem Farooqi,PML (N),"House No. 101-D, Street No. 8, Phase-I DHA Lahore Cantt.",,
+all_members,Ms. Erum Hamid Hameed,PML (N),"House No 16A, Block No 25, Sargodha",,
+all_members,Ms. Sehar Kamran,PPPP,"Goth Choudhry Muhammad Naseem Arian Deh Sarke Kundi Sinjhoro, District Sanghar Apartment No. 301, Karakoram Appartment, Diplomatic Enclave, Sector G-5, Islamabad",,
+all_members,Dr. Sharmila Sahiba Faruqui Hashaam,PPPP,"House # F-22, Street No. 1, Mohala Daad Colony Stadium road, Karachi C-408, Parliament Lodges, Islamabad",,
+all_members,Ms. Shagufta Jumani,PPPP,"House # 701, Mohalla jarar Matiari, District Matairi. E-310, Parliament Lodges, Islamabad",,
+all_members,Ms. Shahida Rehmani,PPPP,"House # A-17, St. # 512, Block-E, Mohalla Ashraf Compound North Nazamabad H-402, Parliament Lodges, Islamabad",,
+all_members,Ms. Syeda Shehla Raza,PPPP,"Flat No. A-10, Mohallah Askari Malir 5, Cantt, Gujro, Tehsil & Distirct Karachi A-403, Parliament Lodges, Islamabad",,
+all_members,Ms. Mahtab Akbar Rashdi,PPPP,"Goth Shah Abad Qamber Road Larkana A-402, Parliament Lodges, Islamabad",,
+all_members,Ms. Mussarat Rafique Mahesar,PPPP,"P.O Mehair kahi Mahesar Tehsil Mahesar District Dadu G-403, Parliament Lodges, Islamabad",,
+all_members,Ms. Mahreen Razzaq Bhutto,PPPP,"Jillani Muhallah Khairpur Mirs F-311, Parliament Lodges, Islamabad",,
+all_members,Dr. Shazia Sobia Aslam Soomro,PPPP,"Nazd Jameh Masjid Soomra House # 349, D Pano Aqil District Sukkur G-401, Parliament Lodges, Islamabad",,
+all_members,Ms. Naz Baloch,PPPP,"16-G, Abdullah Baloch House, Old Golimar Karachi",,
+all_members,Ms. Nikhat Shakeel Khan,MQM,"230- Long Life Houses Block 17 Gulistane- Johar A-405, Parliament Lodges, Islamabad",,
+all_members,Ms. Sabheen Ghoury,MQM,"House No. B-3099, Mohallah Sarfa Bazar Sukkur H-11, Parliament Lodges, Islamabad",,
+all_members,Ms. Rana Ansar,MQM,"Apartment No. 27/G Block 27, Street No. 7, Askari 4, Karachi J-207, Parliament Lodges, Islamabad",,
+all_members,Ms. Sofia Saeed Shah,MQM,"D-09/A, Block-05, Clifton South, Karachi",,
+all_members,Ms. Izbal Zehri,PPPP,"Street # Jhaluan House Poo Mohal Khusdar A-01, Parliament Lodges, Islamabad",,
+all_members,Ms. Kiran Haider,PML (N),"House # 3-7/20 Mohallah Einvdin Quetta Family Suite No. 42, Government Hostel, Islamabad",,
+all_members,Ms. Akhtar Bibi,PML (N),"Ward No. 2, Ismail Bangulzai Dera Murad Jamali District Naseer Abad Balochistan. J-10, Parliament Lodges, Islamabad",,
+all_members,Ms. Aliya Kamran,JUI (P),"House No.70-D, Smungli Housing Scheme, Quetta H-107, Parliament Lodges, Islamabad H # 524 Main Iben-e-Sena Road, G-9/3, Islamabad",,
+all_members,Kesoo Mal Kheal Das,PML (N),"Mohalla Danani, Thana Bola Khan District Jamshoro E-202, Parliament Lodges, Islamabad",,
+all_members,Dr. Darshan,PML (N),"Dabhana Mir Pur Methelo Tehsil Mirpur Methelo, District Gotki E-401, Parliament Lodges, Islamabad",,
+all_members,Nelson Azeem,PML (N),"Mohalla Mission Daska, District Sialkot H-401, Parliament Lodges, Islamabad",,
+all_members,Isphanyar M. Bhandara,PML (N),"Murree Brewery Estate National Park Road, House # 1, Rawalpindi Family Suite No. 01, Government Hostel, Islamabad",,
+all_members,Ramesh Lal,PPPP,"Habib Masjid Road Nand lal House, Shahdad Kot G-212, Parliament Lodges, Islamabad",,
+all_members,Naveed Aamir,PPPP,"Jeeva Cottage, La Salle colony, Phae-II, Opp Tariq Abad, Rasheed Abad, Multan H-07, Parliament Lodges, Islamabad",,
+all_members,Ms. Neelam,PML (N),"Village Muhammad Hayat Post Office Umerkot Gapno, Tehsil & District Umerkot H-09, Parliament Lodges, Islamabad",,
+all_members,Mr. James Iqbal,JUI (P),"New Shami Road House No. 80-A Street No. 11 Peshawar Cantt Tehsil & District Peshawar J-505, Parliament Lodges, Islamabad House No. 51, Street # 20, F-7/2 Islambad","0316-6006001, 0311-3339777",
+all_members,Mr. Ramesh Kumar Vankwani,PPPP,"Vankwani House, Vankwani Mohalla, Islamkot, District Tharparker H-05, Parliament Lodges, Islamabad",0333-2277370,
+all_members,Sanjay Perwani,MQM,"House No.26-A/1 Mohallah Khayaban-e-Tenzeem Phase-V DHA, Karachi, South. House No.6, Parliament Lodges Islamabad.",0300-8246000,
+party_135,Mr. Amir Muqam,PML (N),"Chagom P.O Aloch Tehsil Puran District Shangla A-108, Parliament Lodges, Islamabad",0336-5955507,
+party_135,Mr. Muhammad Idrees,PML (N),"Charagh Abad, P.O Komila, Dassu, District Kohistan J-112, Parliament Lodges, Islamabad",0340-5040001,
+party_135,Sardar Muhammad Yousaf Zaman,PML (N),"Sardar House near Post Graduate Collage, Akhtarabad Tehsil and District Mansehra C-201, Parliament Lodges, Islamabad",0315-4813161,
+party_135,Mr. Anjum Aqeel Khan,PML (N),"Golra Sharif Islamabad G-103, Parliament Lodges Islamabad","0322-5112700,0333-5697799",
+party_135,Mr. Tariq Fazal Chudhary,PML (N),"Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad",0300-8504949,
+party_135,Raja Khurram Shahzad Nawaz,PML (N),"House No, 648, St. # 70, l-8/3, lslamabad",0336-5006687,
+party_135,Sheikh Aftab Ahmad,PML (N),"House No, 1579 Mohallah Cantt. Board Office Attock Cantt E-107, Parliament Lodges, Islamabad",0300-5670054,
+party_135,Malik Sohail Khan,PML (N),"Kamrial Tehsil Pindi ghaib District Attock Family Suite No. 20, Government Hostel, Islamabad",0300-8412841,
+party_135,Raja Osama Sarwar,PML (N),"P.O Khas, Ghora Gali Tehsil Murree District Rawalpindi J-108, Parliament Lodges, Islamabad",0300-5255111,
+party_135,Raja Qamar Ul Islam,PML (N),"Village Bakhral, Tehsil Kallar Syedan District Rawalpindi Family Suite No. 27, Government Hostel, Islamabad.
+House# 99, Street# 6, Gulaez Housing Scheme Phase 3, Rawalpindi",0300-8557646,
+party_135,Mr. Aqeel Malik,PML (N),"Kohistan House, Kohsar Colony G.T Road Texila Rawalpindi H-105, Parliament Lodges, Islamabad",0310-2000063,
+party_135,Mr. Ibrar Ahmed,PML (N),"Hadiya Rusma Khan, Golra Shareef, Islamabad A-10, Parliament Lodges, Islamabad",0321-8507138,
+party_135,Mr. Muhammad Hanif Abbasi,PML (N),"H.No,56-E, Satellite Town Rawalpindi H-204, Parliament Lodges, Islamabad",0300-8550132,
+party_135,Mr. Danyal Chaudhary,PML (N),"Chaklala Scheme.3, Wallayat Khan Road, Rawalplindi",0345-8501502,
+party_135,Maj. (R) Tahir Iqbal,PML (N),"Village Jand Awan, Tehsil & District Chakwal House No.39-A, Street No.1, Shah Allah Ditta, Islamabad",0332-5240106,
+party_135,Sardar Ghulam Abbas,PML (N),"PO Khas, Kot Churdhirian Tehsil Talagang District Chakwal F-206, Parliament Lodges, Islamabad",0333-5818454,
+party_135,Mr. Bilal Azhar Kayani,PML (N),"P.O Khas,Badlote, Tehsil dina District Jhelum A-302, Parliament Lodges, Islamabad",0300-5556627,
+party_135,Chaudhary Farrukh Altaf,PML (N),"H.No. B-14, Civil Line, Jhelum G-205, Parliament Lodges, Islamabad. House No. 129-A, Street No. 10, E-7, Islamabad",0300-8510510,
+party_135,Choudhary Naseer Ahmed Abbas,PML (N),"Village Sidh, Tehsil Kharian District Gujrat H-309, Parliament Lodges, Islamabad",0300-8528585,
+party_135,Mr. Nasir Iqbal Bosal,PML (N),"Toba Mank Mian, Bosal, Sakhar Tehsil Malakwal, District Mandi Bahauddin J-410, Parliament Lodges, Islamabad",0301-8455110,
+party_135,Chaudhry Armghan Subhani,PML (N),"Dak Khana Khas Wario Tehsil & Distt. Sialkot H-109, Parliament Lodges, Islamabad",0300-8614123,
+party_135,Khawaja Muhammad Asif,PML (N),"Mahmood Ghaznavi Road House # 118 Sialkot Cantt. F-301, Parliament Lodges, Islamabad",0300-8440640,
+party_135,Mr. Ali Zahid,PML (N),"169-C, Alauddin Road Lahore Cantt. E-108, Parliament Lodges, Islamabad",0301-2417777,
+party_135,Syeda Nosheen Iftikhar,PML (N),"Village Alo Mahan Tehsil Daska District Sialkot J-205, Parliament Lodges, Islamabad",-,
+party_135,Mr. Anwar-ul-Haq Chaudhary,PML (N),"Norang Abad, Dak Khana Khas Shabar Garh, District Narowal. F-110, Parliament Lodges, Islamabad",0300-7760048,
+party_135,Mr. Ahsan Iqbal Chaudhary,PML (N),"lqbal Manzal Jassar Bypass, Narowal House 9, Street # 67, G-6/4, Islamabad",0300-5012345,
+party_135,Chaudhry Mahmood Bashir Virk,PML (N),"House No. 50-DC Road Gujranwala A-210, Parliament Lodges, Islamabad",0300-6420940,
+party_135,Mr. Zulfiqar Ahmad,PML (N),"Dhing Wali Eminabad, Tehsil Kamoke, District Gujranwala",-,
+party_135,Mr. Shahid Usman,PML (N),"Street Haji lbrahim Wali , Gulshan abad, Gujranwala J-301, Parliament Lodges, Islamabad",0321-7418483,
+party_135,Mr. Azhar Qayyum Nahra,PML (N),Nahra House Hafiz Abad Road Nowshera Virkan District Gujranwala,-,
+party_135,Mr. Mukhtar Ahmad Malik,PML (N),"Bherth Sherazi Tehsil Bherth District Sargodha G-101, Parliament Lodges, Islamabad",0300-8450392,
+party_135,Mr. Zulfiqar Ali Bhatti,PML (N),"Bhatti House, 49 Tail, Bhatti Medical Complex, Sargodha F-306, Parliament Lodges, Islamabad","0300-8603103,0301-8606333",
+party_135,Malik Shakir Bashir Awan,PML (N),"3-A Civil Lines, Jauharabad, District Khushab F-205, Parliament Lodges, Islamabad","0300-6079924, 0301-6542429",
+party_135,Sardar Rashid Akbar Khan,PML (N),"Nawani House Dak khana Shahani Nawani Tehsil & District Bakhar E-301, Parliament Lodges, Islamabad.",0300-9476680,
+party_135,Mr. Qaiser Ahmed Sheikh,PML (N),"Ragiwali Chiniot 188-C, KDA-1, Off Karsaz Road, Karachi G-510, Parliament Lodges, Islamabad.","0333-4092693, 021-35612224",
+party_135,Ch. Muhammad Shahbaz Babar,PML (N),"Karmanawali Haweli Sharif abad, P.O Khas, Chak # 467, Tehsil Samandri District Faisalabad. E-103, Parliament Lodges, Islamabad",0300-8220184,
+party_135,Mr. M Junaid Anwar Chaudhry,PML (N),"Alhabib Factory, Shorkot Road, Toba Tek Singh J-212, Parliament Lodges, Islamabad",0321-4781478,
+party_135,Dr. Shezra Mansab Ali Khan Kharal,PML (N),"Kharal House, Mohalla Rai Mansab Ali Khan, Nankana Sahib F-408, Parliament Lodges, Islamabad",-,
+party_135,Mr. Ahmad Atteeq Anwer,PML (N),"P.O Muridke Nangal Kaswala Tehsil Muridke, District Sheikhupura J-303, Parliament Lodges, Islamabad.",0345-5355522,
+party_135,Rana Tanveer Hussain,PML (N),"318, Upper Mall Lahore E-203, Parliament Lodges, Islamabad.",0300-8442255,
+party_135,Mr. Muhammad Hamza Shahbaz Sharif,PML (N),"180-H Block Model Town Lahore F-211, Parliament Lodges, Islamabad.",0321-8484645,
+party_135,Mr. Ali Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-402, Parliament Lodges, Islamabad",0300-4024900,
+party_135,"Sardar Ayaz Sadiq, Speaker National Assembly",PML (N),"90-B Sardar Street, Sardar Trust Eye Hospital, Allama Iqbal Road, Garhi Shahu, Lahore 17, Justice Sardar Iqbal Road, Gulberg-V, Lahore C-202, Parliament Lodges, Islamabad",-,
+party_135,Mr. Waseem Qadir,PML (N),"60 Chah miran Road Faizbagh Lahore F-402, Parliament Lodges, Islamabad","0321-4097273, 0324-9416373",
+party_135,Mian Muhammad Shehbaz Sharif,PML (N),"House # 96-H, Model Town, Lahore",-,
+party_135,Rana Mubashar Iqbal,PML (N),P.O Box 4C-27C Khayaban Amin Lahore. 30-B Old MNA Hostel,0300-4007775,
+party_135,Mr. Muhammad Afzal,PML (N),"Samsani Khoi, Johar Town, Lahore. C-203, Parliament Lodges, Islamabad.",-,
+party_135,Malik Saif-ul-Malook Khokhar,PML (N),"Khokhar Ayub Chowk Expo Center Johar Town Lahore H-202, Parliament Lodges, Islamabad.",0300-8492690,
+party_135,Mr. Attaullah Tarar,PML (N),"456 G-3, Johar Town, Lahore G-201, Parliament Lodges, Islamabad.",0323-4444082,
+party_135,Mian Muhammad Nawaz Sharif,PML (N),"House No. 180-181 H Model Town Lahore H-306, Parliament Lodges, Islamabad.",-,
+party_135,Mr. Saad Waseem Sheikh,PML (N),"Main Circular Road Beron Mori Gate, Kasur C-102, Parliament Lodges, Islamabad.",-,
+party_135,Mr. Rasheed Ahmad Khan,PML (N),"P.O Dostpura, FatehPur, Tehsil & District Kasur. E-106, Parliament Lodges, Islamabad.",032-38566666,
+party_135,Rana Muhammad Hayat Khan,PML (N),"Gala Mandi Ward # 01, Phool Nagar Tehsil Patoki District Kasur. A-101, Parliament Lodges, Islamabad",0333-4231155,
+party_135,Mr. Nadeem Abbas,PML (N),"House # 1, D-Block Model Cooperative Housing Society Okara. E-111, Parliament Lodges, Islamabad",0300-6959550,
+party_135,Mr. Riaz Ul Haq,PML (N),"14-CModel Cooperative Housing Society Okara A-103, Parliament Lodges, Islamabad.","0300-5113380, 0300-4298829",
+party_135,Mr. Muhammad Mueen Wattoo,PML (N),"Jamal Kot P.O Khas Tehsil Depalpur District Okara J-307, Parliament Lodges, Islamabad","0300-4002334, 0302-9848678",
+party_135,Mr. Ahmad Raza Maneka,PML (N),"P.O Pir Ghani District & Tehsil Pak Patan E-304, Parliament Lodges, Islamabad",0300-8452073,
+party_135,Rana Iradat Sharif Khan,PML (N),"House No. 64, Mohallah Gulshan Iqbal Colony Arif Wala District Pakpatan. H-312, Parliament Lodges, Islamabad",0345-8446949,
+party_135,Syed Imran Ahmad Shah,PML (N),"Sadaat Manzil Nai Abadi Sahiwal Suit No. 21, old MNA Hostel","0322-7007000, 0321-8290127",
+party_135,Mr. Muhammad Raza Hayat Harraj,PML (N),"31-D, New Muslim Town Lahore. J-304, Parliament Lodges, Islamabad",0333-5211786,
+party_135,Mr. Muhammad Khan Daha,PML (N),"Daha House old Khanewal House No. 466 Khanewal E-109, Parliament Lodges, Islamabad",-,
+party_135,Choudhary Iftikhar Nazir,PML (N),"House # 13, Block # 3, Jahaniyan District Khaniwal. J-404, Parliament Lodges, Islamabad",0342-9111111,
+party_135,Rana Muhammad Qasim Noon,PML (N),"Shah Muhammad Ali Wala Basti Mithu Sharki Tehsil Shujabad, Multan. C-407, Parliament Lodges, Islamabad",0323-5741457,
+party_135,Mr. Abdul Rehman Khan Kanju,PML (N),P/O Ameer Pur Sadat Ali Pur Kanju Tehsil Kahror Pacca District Lodhran,-,
+party_135,Mr. Khan Muhammad Saddique Khan Baloch,PML (N),"Basti Haweli Naseer Khan P.O Khas, Haweeli Naseer Khan Tehsil and District Lodhran. A-401, Parliament Lodges, Islamabad",0300-9680322,
+party_135,Mr. Sajid Mehdi,PML (N),"16-Block Borewalla, District Vehari. E-102, Parliament Lodges, Islamabad",0300-8448984,
+party_135,Begum Tehmina Daultana,PML (N),"38-B Grain Market Vehari J-201, Parliament Lodges, Islamabad",-,
+party_135,Mr. Muhammad Abdul Ghaffar Watto,PML (N),"P/O Mecleod Gunj Khola Mirzeka Tehsil Minchanabad District Bahawalnagar J-508, Parliament Lodges, Islamabad",0300-7580567,
+party_135,Mr. Alam Dad Laleka,PML (N),"Joyia House Haroonabad District Bahawalnagar. J-204, Parliament Lodges, Islamabad",0300-4542094,
+party_135,Mr. Ehsan-ul-Haq Bajwa,PML (N),"Bajwa House 13-G Road Chishtian. J-412, Parliament Lodges, Islamabad",0307-7474174,
+party_135,Mian Riaz Hussain Pirzada,PML (N),"Village Sheikhwahan Tehsil Khairpur Tami wali District Bahawalpur H-409, Parliament Lodges, Islamabad",0300-5007649,
+party_135,Makhdoom Syed Sami-ul-Hassan Gillani,PML (N),"Makhdoom House Oposite Gate Boys School Ouch Sharif Tehsil Ahmed Pur, District Bahawalpur E-104, Parliament Lodges, Islamabad.",0300-8689998,
+party_135,Mr. Muhammad Usman Awaisi,PML (N),"Khanq Sharif Dakhana Khas, Bahalpur F-303, Parliament Lodges, Islamabad.",0300-5200890,
+party_135,Malik Muhammad Iqbal,PML (N),"Basti Fair Abad Multan Road Bahawalpur F-102, Parliament Lodges, Islamabad",0322-6845555,
+party_135,Mr. Muhammad Azhar Khan Leghari,PML (N),"P.O Khas Rahimabad Tehsil Sadiq Abad District Rahim Yar Khan G-305, Parliament Lodges, Islamabad.",0300-8446525,
+party_135,Mr. Aamir Talal Khan,PML (N),"Gopang Bairor circular road near boys degree college Ali pur, District Muzaffar Garh. G-105, Parliament Lodges, Islamabad.",0321-2222174,
+party_135,Mr. Abdul Qadir Khan,PML (N),"Bahader Garh House, Chowk Chorhata, Dera Ghazi Khan. H-304, Parliament Lodges, Islamabad",0300-6785499,
+party_135,Sardar Awais Ahmad Khan Leghari,PML (N),"BMP Post ander Pahard Fort Minro P.O Khas D.G, Khan",-,
+party_135,Mr. Ammar Ahmad Khan Leghari,PML (N),"BMP Post Andar Sector Pahar P.O khas D.G Khan A-309, Parliament Lodges, Islamabad.",0333-5441111,
+party_135,Mr. Hafeez-ur-Rehman Khan Drishak,PML (N),"Dreshak House Kot Mithan Tehsil,District Rajanpur E-404, Parliament Lodges, Islamabad",0345-8470333,
+party_135,Mr. Shamsher Ali Mazari,PML (N),"Khas Rojhan, District Rajanpur G-207, Parliament Lodges, Islamabad",0300-2800000,
+party_135,Sardar Muhammad Yaqoob Khan Nasar,PML (N),"House No. 40 Street No, 27 Sector F-10/1 islamabad E-412, Parliament Lodges, Islamabad",0333-7777757,
+party_135,Mian Khan Bugti,PML (N),"P.O Box Mat, Sui, Thoni, Tehsil Sui, District Dera Bugti G-410, Parliament Lodges, Islamabad",0345-8888779,
+party_135,Mir Khan Muhammad Jamali,PML (N),"Khan Garh Jamall, Mohallah Ward No. 24 Dera Allah Yar, Tehsil Jhat Phat, District Jaferabad H-308, Parliament Lodges, Islamabad",0347-2527590,
+party_135,Mr. Jam Kamal Khan,PML (N),"Khaiban E Ameer Khusro Phase # 7, Extention DHA House No. 18, Karachi E-409, Parliament Lodges, Islamabad",0345-2388063,
+party_135,Haji Jamal Shah Kakar,PML (N),"P.O Zob Shahab Zai, Tehsil & District Zob Government Hostel No. 15",0300-5556614,
+party_135,Ms. Shaista Khan,PML (N),"P.O Khula Butt Town Ship Jutti Pind, Tehsil & District Haripur Family Suite Postal Adress No. 05, Government Hostel, Islamabad",-,
+party_135,Ms. Ghazala Anjum,PML (N),"Rathini Koghuzi Lower Chitral Family Suite No. 46, Government Hostel, Islamabad",-,
+party_135,Ms. Shaheen,PML (N),"Tora Banda, P.O Palo Dehri, Tehsil Rustam, District Mardan Family Suite No. 02, Government Hostel, Islamabad.",-,
+party_135,Ms. Samar Haroon Bilour,PML (N),"House No. 151, Bilour Town, P/O Yaka Toot, Mohallah Saleem Abad, Peshawar",-,
+party_135,Ms. Saeeda Jamshid,PML (N),"Sha Melat Zarefy, Shergarh, Tehsil Takht Bhai, District Mardan",-,
+party_135,Ms. Tahira Aurangzeb,PML (N),"House No. DD/46, Mohallah Shamsabad Murree Road Rawalpindi A-303, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shaista Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-404, Parliament Lodges, Islamabad",-,
+party_135,Ms. Muneeba Iqbal,PML (N),"House V, P.O Rasoolpur Tarer District Hafizabad. H-310, Parliament Lodges, Islamabad",-,
+party_135,Ms. Nuzhat Sadiq,PML (N),"12-Egerton Road, Lahore House # 213, St. # 33, F-10/1 Islamabad.",-,
+party_135,Ms. Musarrat Asif Khawaja,PML (N),"Mehmood Ghaznavi Road House # 118, Sialkot Cantt. F-302, Parliament Lodges, Islamabad.",-,
+party_135,Ms. Seema Mohi ud Din Jameeli,PML (N),"House # 406, St # 34, I-8/2, Islamabad F-105, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shaza Fatima Khawaja,PML (N),"118-Mehmood Ghaznavi Road, Sialkot Cantt. A-409, Parliament Lodges, Islamabad",-,
+party_135,Ms. Romina Khurshid Alam,PML (N),"Romina K. Alam C/o Tanvir K. Alam Islam Colony Gali No. 1, Sialkot Road, Gujrat F-309, Parliament Lodges, Islamabad",-,
+party_135,Ms. Wajiha Qamar,PML (N),"Daira Javed Qamar, Mohallah Abkari, Shakkar Garh, District Narowal G-301, Parliament Lodges, Islamabad",-,
+party_135,Ms. Zeb Jaffar,PML (N),"House # 16, St. # 60, F6/3, Islamabad Family Suite No. 35, Government Hostel, Islamabad",-,
+party_135,Ms. Kiran lmran Dar,PML (N),"St. # 14, Fateh Sher Road Mozang. J-302, Parliament Lodges, Islamabad",-,
+party_135,Ms. Zahra Wadood Fatemi,PML (N),"H. No. 2, Hussain Road, Bani Gala, Islamabad J-310, Parliament Lodges, Islamabad",-,
+party_135,Ms. Asia Naz Tanoli,PML (N),"Lala Rukh Colony Eid Gah Road, House # 111-B Wah Cantt. Tehsil Taxila District Rawalpindi.",-,
+party_135,Ms. Saba Sadiq,PML (N),"House # 187, Mohallah Gulshan block Alam Iqbal Town, Lahore. H-411, Parliament Lodges, Islamabad",-,
+party_135,Ms. Farah Naz Akbar,PML (N),"Baigo Khal, Dak Khana Khas, Lucki Marwat J-210, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shahnaz Saleem Malik,PML (N),"House # 02, Block-B, Khayaban-E, Serwar, DG Khan F-103, Parliament Lodgs, Islamabad",-,
+party_135,Ms. Zainab Mehmood Baloch,PML (N),"House No.122, Block C-1, Sector A Engineers Town, Defence Road, Lahore",-,
+party_135,Ms. Tamkeen Akhtar Niazi,PML (N),"Mohalla Chah Khan Bahadar Sultan Khan, balo Khail Road Mianwali House No. 240, St 54, I-8/3 Islamabad",-,
+party_135,Ms. Saira Tarar,PML (N),"P. O Khas, Kolo Tarar Tehsil & District Hafizabad J-211, Parliament Lodges, Islamabad",-,
+party_135,Ms. Huma Akhtar Chughtai,PML (N),"House No.18, Range Road, Westridge-III, Rawalpindi Cantt.",-,
+party_135,Ms. Mah Jabeen Khan Abbasi,PML (N),Dak Khana Anayati Sardar Pur Tehsil Khairpur District Bahawalpur,-,
+party_135,Ms. Gulnaz Shahzadi,PML (N),"Dubarji Mallian Dak Khana Fateh Garh, Daska Road Sialkot G-102, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shamaila Rana,PML (N),"House # E-504, Street # 2, Mohalla Nadrabad Badian Road Lahore Cantt.",-,
+party_135,Ms. Shazia Farid,PML (N),"Mohallah Cheema Aroop Dak Khana Khas Tehsil & District Gujranwala Family Suite No. 29, Government Hostel, Islamabad",-,
+party_135,Ms. Syeda Amnah Batool,PML (N),"House # 337, Sector A, Street # 8, DA Phase # 6, Lahore",-,
+party_135,Ms Rabia Naseem Farooqi,PML (N),"House No. 101-D, Street No. 8, Phase-I DHA Lahore Cantt.",-,
+party_135,Ms. Erum Hamid Hameed,PML (N),"House No 16A, Block No 25, Sargodha",-,
+party_135,Ms. Kiran Haider,PML (N),"House # 3-7/20 Mohallah Einvdin Quetta Family Suite No. 42, Government Hostel, Islamabad",-,
+party_135,Ms. Akhtar Bibi,PML (N),"Ward No. 2, Ismail Bangulzai Dera Murad Jamali District Naseer Abad Balochistan. J-10, Parliament Lodges, Islamabad",-,
+party_135,Kesoo Mal Kheal Das,PML (N),"Mohalla Danani, Thana Bola Khan District Jamshoro E-202, Parliament Lodges, Islamabad",-,
+party_135,Dr. Darshan,PML (N),"Dabhana Mir Pur Methelo Tehsil Mirpur Methelo, District Gotki E-401, Parliament Lodges, Islamabad",-,
+party_135,Nelson Azeem,PML (N),"Mohalla Mission Daska, District Sialkot H-401, Parliament Lodges, Islamabad",-,
+party_135,Isphanyar M. Bhandara,PML (N),"Murree Brewery Estate National Park Road, House # 1, Rawalpindi Family Suite No. 01, Government Hostel, Islamabad",-,
+party_135,Ms. Neelam,PML (N),"Village Muhammad Hayat Post Office Umerkot Gapno, Tehsil & District Umerkot H-09, Parliament Lodges, Islamabad",-,
+party_136,Mr. Fateh Ullah Khan,PPPP,"Mian Khel House near Besahki Ground Circular Road Dl Khan City C-107, Parliament Lodges Islamabad","0333-9916661, 0346-7862332",
+party_136,Raja Pervez Ashraf,PPPP,"Sangar House Mohree Raigan, Kauntrilla, Gujar Khan F-202, Parliament Lodges, Islamabad",-,
+party_136,Syed Ali Qasim Gillani,PPPP,"Mohallah Gillani House Gous-ul-Azam Road, Qadirpur Raan Town , Tehsil Multan Saddar District Multan",-,
+party_136,Syed Ali Musa Gilani,PPPP,"Gilani House, House# 1, Mohalla Ghous-ul-Azam Road, Multan A-208, Parliament Lodges, Islamabad",0321-3333122,
+party_136,Syed Abdul Kadir Gillani,PPPP,"House # 82, St # 18. Phase-III, DHA Lahore. E-306, Parliament Lodges, Islamabad",0321-5711111,
+party_136,Syed Murtaza Mahmud,PPPP,"House No.101 B, Model Town, Lahore Jamal Din Wali Estate, Sadiqabad, Rahimyar Khan F-106, Parliament Lodges, Islamabad",0333-4112299,
+party_136,Makhdoom Tahir Rashid Ud Din,PPPP,Rahim Yar Khan,-,
+party_136,Syed Mustafa Mehmood,PPPP,"House No. 101-B, Model Town, Lahore J-110, Parliament Lodges, Islamabad.",0345-4444034,
+party_136,Nawabzada Iftikhar Ahmed Khan Babar,PPPP,"Kothi Nawab Sahib, GT Road, Tehsil and District Muzaffargarh. E-311, Parliament Lodges, Islamabad.",0333-6035503,
+party_136,Mr. Aijaz Hussain Jakhrani,PPPP,"Jakhrani House, Mukitarkari Road, Jacobabad Sindh H-302, Parliament Lodges, Islamabad",0300-5551905,
+party_136,Mr. Ali Jan Mazari,PPPP,"Mazari House, Colony No. 1, Deramore Kashmore G-409, Parliament Lodges, Islamabad",0333-3377775,
+party_136,Mir Shabbir Ali Bijarani,PPPP,"Karam Pur Tehsil Tagrani District Kashmore H-201, Parliament Lodges, Islamabad",0300-2816959,
+party_136,Mr. Muhammad Shaharyar Khan Mahar,PPPP,"P.O Khas Wazirabad Taluka Lakhi Dist: Shikarpur A-407, Parliament Lodges, Islamabad",0300-8287103,
+party_136,Mr. Bilawal Bhutto Zardari,PPPP,"Naudero House, Neudero Taluka, Ratodero, District Larkana Zardari House St. 19, F-8, Islamabad",-,
+party_136,Mr. Nazir Ahmed Bhugio,PPPP,"Muhalla Bughio P.O Khas, Gudd Taluka Bakrani District Larkana C-207, Parliament Lodges, Islamabad","0333-2324212,0300-2924212",
+party_136,Mr. Khurshed Ahmed Junejo,PPPP,"Village Dhamrah, P.O. Dhamra, Dhamrah Taluka/District Larkana J-203, Parliament Lodges, Islamabad",0300-3412966,
+party_136,Mir Amer Ali Khan Magsi,PPPP,"Sardar Mahallah Jhall Magsi C-104, Parliament Lodges, Islamabad.",0333-2828281,
+party_136,Mr. Khalid Ahmed Khan Lund,PPPP,"Khalid Abad P.O Jarwar Gher kun Mirpur Mathelo District Ghotki. A-104, Parliament Lodges, Islamabad.",0300-0988888,
+party_136,Mr. Ali Gohar Khan Mahar,PPPP,"Village Khan Sarh Sharif P.O Khanpur Mahraj Khan Garh. F-201, Parliament Lodges, Islamabad",0321-7555555,
+party_136,Mr. Nauman Islam Shaikh,PPPP,"H# 416-2C, Mohalla Upper Queens Road Sukkur H-212, Parliament Lodges, Islamabad","0313-7111111, 0331-7111111",
+party_136,Syed Khursheed Ahmed Shah,PPPP,"Professor Housing Society, Senator Imdad Awan, Raod, Sukkur","0333-7101623, 0334-7102222",
+party_136,Dr. Nafisa Shah,PPPP,"Jillani Mohallah Khairpur Mir E-212, Parliament Lodges, Islamabad",-,
+party_136,Pir Syed Fazal Ali Shah Jillani,PPPP,"Rani Pur P.O Tehsil Sobhodero District Khairpur J-202, Parliament Lodges, Islamabad","0333-5299323, 0313-3377700",
+party_136,Syed Javed Ali Shah Jillani,PPPP,"Jillani House Khairpur C-406, Parliament Lodges, Islamabad",0301-3008777,
+party_136,Syed Abrar Ali Shah,PPPP,"Syed Mohalla Dak Khana Aqil Shah (Halani) Tehsil Mehrab Pur, District Noshehro Feroz A-205, Parliament Lodges, Islamabad","0300-3235789, 0345-5922222",
+party_136,Mr. Zulfiqar Ali Behan,PPPP,"P.O. Dheeran Taluka Moro District Noshero Feroze, Sindh C-205, Parliament Lodges, Islamabad","0322-2022225, 0300-2022225",
+party_136,Ms. Aseefa Bhutto Zardari,PPPP,"House No. 03, Block-01, Zardari House, Housing Society Nawab Shah, District Shaheed Benazirabad Zardari House St # 19, F-8, Islamabad",-,
+party_136,"Syed Ghulam Mustafa Shah, Deputy Speaker National Assembly",PPPP,"Syed Mohallah, 12 Mehrabpur, P.O Mehrabpur, Taluka Sakrand, District Shaheed Benazirabad C-103, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shazia Marri,PPPP,"Raees Mohalla, Berani, District Sanghar, Sindh E-210, Parliament Lodges, Islamabad",-,
+party_136,Mr. Salahuddin Junejo,PPPP,"Village Sanjar Khan Junejo, Daak Khana Tando Adam, Dadi, Taluka Tando Adam, District Sanqhar C-309, Parliament Lodges, Islamabad",0300-8232227,
+party_136,Pir Aftab Hussain Shah Jilani,PPPP,"Mohallah Pir Colony Jilani House Mirpur Khas E-209, Parliament Lodges, Islamabad",0300-5032333,
+party_136,Mir Munawar Ali Talpur,PPPP,"Dakhana Kot Mirs Deh No. 282, Tehsil Kot Ghulam Muhammad, District Mirpurkhas. E-208, Parliament Lodges, Islamabad","0334-0202466, 0300-2381624",
+party_136,Saba Talpur,PPPP,"Sindhi Muslim Housing Society, House No.A-110, Qasimabad, District Hyderabad",-,
+party_136,Pir Ameer Ali Shah Jeelani,PPPP,"Dargah Sharif Noor Mohammad Shah P.O Kamaro Sharif, Lakhari Tehsil Tando Allahyar F-109, Parliament Lodges, Islamabad",0300-3003007,
+party_136,Dr. Mahesh Kumar Malani,PPPP,"Malani House, Brahman Mohalla Mithi, District Thaarparkar J-406, Parliament Lodges, Islamabad.",0333-2645456,
+party_136,Makhdoom Jamil uz Zaman,PPPP,"Makhdoom House Hala, District Matiari, Sindh C-209, Parliament Lodges, Islamabad",0300-0122193,
+party_136,Mr. Zulfiqar Sattar Bachani,PPPP,"Bachani House Near Sattar Petrol Pump Muhallah Patoli Tando Allahyar Taluka & District Tando Allahyar E-201, Parliament Lodges, Islamabad",0300-8251299,
+party_136,Syed Hussain Tariq,PPPP,"House No.79-A, Unit 3, Latifabad, Haiderabad J-311, Parliament Lodges, Islamabad",0300-3055166,
+party_136,Syed Naveed Qamar,PPPP,"14-F, Block 4, Kehkashan, Clifton, Karachi. C-305, Parliament Lodges, Islamabad.",0300-5000222,
+party_136,Mir Ghulam Ali Talpur,PPPP,"Ward No 01 Mohallah Mir, Tando Ghulam Ali Tehsil Matli District Badin J-309, Parliament Lodges, Islamabad",0302-2714747,
+party_136,Haji Rasool Bux Chandio,PPPP,"Village Haji Sobho Khan Chandio P.O Tando M. Khan, Kodrio Tehsil Tando Ghulam Haider, District T.M Khan. A-110, Parliament Lodges, Islamabad",0300-8377097,
+party_136,Syed Ayaz Ali Shah Sheerazi,PPPP,"Village Syedpur Taluka and District Sujawal H-203, Parliament Lodges, Islamabad","0300-2400032, 0300-7741111",
+party_136,Mr. Sadiq Ali Memon,PPPP,"Deh Dhand Shakrani P.O & Tehsil Ghora Bari District Thatha F-204, Parliament Lodges, Islamabad",0300-8285257,
+party_136,Malik Asad Sikandar,PPPP,"Mohalla Malik House Kotri, District Jamshoro H-101, Parliament Lodges, Islamabad","0306-0999999, 0345-0999999",
+party_136,Mr. Irfan Ali Leghari,PPPP,"Kot Village Parya P.O Seeta Road Baghana Tehsil KN Shah, District Dadu G-104, Parliament Lodges, Islamabad",0345-3858178,
+party_136,Mr. Rafiq Ahmed Jamali,PPPP,"P.O Bhawalpur, Tehsil Johi District Dadu A-203, Parliament Lodges, Islamabad",0337-8651786,
+party_136,Jam Abdul Karim Bijar,PPPP,"Jam Murad Ali Khan Jokhio Goth house No. 23 dahkana Murad Memon Goth Tehsil, District Malir Karachi G-107, Parliament Lodges, Islamabad",0345-4502010,
+party_136,Syed Rafiullah,PPPP,"House No. 647, Street No. 16, Askari 5, Malir Cantt Gujro, Karachi G-303, Parliament Lodges, Islamabad","0315-3511721, 0300-3111786",
+party_136,Mr. Abdul Hakeem Baloch,PPPP,"C-60 Tipu Sultan Society Opposite Malir Cantt Karachi Family Suite No.31, Govt. Hostel, Islamabad",0302-2645830,
+party_136,Mr. Asad Alam Niazi,PPPP,"Dak Khana Khas, Ahmed Khan Wala Tehsil & District Mianwali J-512, Parliament Lodges, Islamabad",0300-8281313,
+party_136,Sardar Nabil Ahmed Gabol,PPPP,"Goth Sardar Nabil Gabol P.O Taku Baran Thana Bolan Khan, District Jamshoro. C-204, Parliament Lodges, Islamabad",0321-5555246,
+party_136,Mirza Ikhtiar Baig,PPPP,"House # 73, St. # 24, Khayaban Muslim Phase-6 DHA Karachi H-210, Parliament Lodges, Islamabad",0321-8229373,
+party_136,Mr. Abdul Qadir Patel,PPPP,"C-1/IV Maymar Lake view appartments Clifton Block-5, Karachi. Government Hostel Old No. 16.",-,
+party_136,Malik Shah,PPPP,"P.O Khas, Lashkar Aab Tehsil Walbandin, District Chaghi E-312, Parliament Lodges, Islamabad",0333-7819191,
+party_136,Nawabzada Mir Jamal Khan Raisani,PPPP,"Muhallah Raisani House Raisani Road Quetta E-406, Parliament Lodges, Islamabad",0333-8000079,
+party_136,Ms. Asma Arbab Alamgir,PPPP,"Arbab House, University Road Jhangirabad Tehkal Bala, Pesawar Arbab House No. 2, Street No. 26, Parveen Shakir Road F-7/2, Islamabad",-,
+party_136,Ms. Naima Kanwal,PPPP,"Muslim Abad, Post Office, Saeed Abad, Dera Ismail Khan Family Suite No. 14, Government Hostel, Islamabad",-,
+party_136,Ms. Hina Rabbani Khar,PPPP,"House No.27, Falcon Enclave, Tufail Road, Lahore Cantt. F-312, Parliament Lodges, Islamabad",-,
+party_136,Ms. Samina Khalid Ghurki,PPPP,"House No. 17/1 Block J, Phase 1, Defence Housing Authority Lahore Cantt District Lahore C-105, Parliament Lodges, Islamabad",-,
+party_136,Ms. Natasha Daultana,PPPP,"Dera Natasha Daultana, Luddan, District Vehari H-106, Parliament Lodges, Islamabad",-,
+party_136,Ms. Sehar Kamran,PPPP,"Goth Choudhry Muhammad Naseem Arian Deh Sarke Kundi Sinjhoro, District Sanghar Apartment No. 301, Karakoram Appartment, Diplomatic Enclave, Sector G-5, Islamabad",-,
+party_136,Dr. Sharmila Sahiba Faruqui Hashaam,PPPP,"House # F-22, Street No. 1, Mohala Daad Colony Stadium road, Karachi C-408, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shagufta Jumani,PPPP,"House # 701, Mohalla jarar Matiari, District Matairi. E-310, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shahida Rehmani,PPPP,"House # A-17, St. # 512, Block-E, Mohalla Ashraf Compound North Nazamabad H-402, Parliament Lodges, Islamabad",-,
+party_136,Ms. Syeda Shehla Raza,PPPP,"Flat No. A-10, Mohallah Askari Malir 5, Cantt, Gujro, Tehsil & Distirct Karachi A-403, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mahtab Akbar Rashdi,PPPP,"Goth Shah Abad Qamber Road Larkana A-402, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mussarat Rafique Mahesar,PPPP,"P.O Mehair kahi Mahesar Tehsil Mahesar District Dadu G-403, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mahreen Razzaq Bhutto,PPPP,"Jillani Muhallah Khairpur Mirs F-311, Parliament Lodges, Islamabad",-,
+party_136,Dr. Shazia Sobia Aslam Soomro,PPPP,"Nazd Jameh Masjid Soomra House # 349, D Pano Aqil District Sukkur G-401, Parliament Lodges, Islamabad",-,
+party_136,Ms. Naz Baloch,PPPP,"16-G, Abdullah Baloch House, Old Golimar Karachi",-,
+party_136,Ms. Izbal Zehri,PPPP,"Street # Jhaluan House Poo Mohal Khusdar A-01, Parliament Lodges, Islamabad",-,
+party_136,Ramesh Lal,PPPP,"Habib Masjid Road Nand lal House, Shahdad Kot G-212, Parliament Lodges, Islamabad",-,
+party_136,Naveed Aamir,PPPP,"Jeeva Cottage, La Salle colony, Phae-II, Opp Tariq Abad, Rasheed Abad, Multan H-07, Parliament Lodges, Islamabad",-,
+party_136,Mr. Ramesh Kumar Vankwani,PPPP,"Vankwani House, Vankwani Mohalla, Islamkot, District Tharparker H-05, Parliament Lodges, Islamabad",0333-2277370,
+all_members,Mr. Noor Alam Khan,JUI (P),"Village and Post Office Haryana Payan, Tehsil and District Peshawar C-108, Parliament Lodges, Islamabad",0333-9179662,
+all_members,Mr. Misbah Uddin,JUI (P),"Eidar Tehsil Meer Ali North Waziristan J-401, Parliament Lodges Islamabad",0319-9064062,
+all_members,Sayed Sami Ullah,JUI (P),"Mohallah Shamsudin St.# 3, Tehsil & District Zhob F-S. # 25, Government Hostel, Islamabad",0331-9747245,
+all_members,Mr. Mohammad Usman Badini,JUI (P),"Mohalla Badini, Noshaki E-101, Parliament Lodges, Islamabad",0333-8110008,
+all_members,Moulana Abdul Ghafoor Haideri,JUI (P),"Mohalla Kohing, Kalat G-211, Parliament Lodges, Islamabad",0300-8529908,
+all_members,Moulana Fazl-ur-Rahman,JUI (P),"Muhala Shehbazkhel Dakkhana Abdul Khel Tehsil Pahar Pur District Dera lsmail Khan G-209, Parliament Lodges, Islamabad.",0300-8506684,
+all_members,Shahida Begum,JUI (P),"Mohalla Syed Khel Lucky Marwat G-208, Parliament Lodges, Islamabad",-,
+all_members,Ms. Naeema Kishwar Khan,JUI (P),"Gujar Gari Mardan J-105, Parliament Lodges, Islamabad",-,
+all_members,Ms. Aliya Kamran,JUI (P),"House No.70-D, Smungli Housing Scheme, Quetta H-107, Parliament Lodges, Islamabad H # 524 Main Iben-e-Sena Road, G-9/3, Islamabad",-,
+all_members,Mr. James Iqbal,JUI (P),"New Shami Road House No. 80-A Street No. 11 Peshawar Cantt Tehsil & District Peshawar J-505, Parliament Lodges, Islamabad House No. 51, Street # 20, F-7/2 Islambad","0316-6006001, 0311-3339777",
+all_members,Mr. Muhammad Akhtar Mengal,BNP,"Mohalla Sardari Shahar District Khuzdar. J-209, Parliament Lodges, Islamabad",0336-9114111,
+all_members,Mr. Hameed Hussain,MWMP,"Sara Gala Kirman District Kurram H-403, Parliament Lodges Islamabad",0302-8582000,
+all_members,Mr. Mehmood Khan Achakzai,PKMAP,"Inayat Ullah Karez Gulistan A-304, Parliament Lodges, Islamabad
+House No. 3/A Park Road, F-8/1, Islamabad",0300-3808061,
+party_135,Mr. Amir Muqam,PML (N),"Chagom P.O Aloch Tehsil Puran District Shangla A-108, Parliament Lodges, Islamabad",0336-5955507,
+party_135,Mr. Muhammad Idrees,PML (N),"Charagh Abad, P.O Komila, Dassu, District Kohistan J-112, Parliament Lodges, Islamabad",0340-5040001,
+party_135,Sardar Muhammad Yousaf Zaman,PML (N),"Sardar House near Post Graduate Collage, Akhtarabad Tehsil and District Mansehra C-201, Parliament Lodges, Islamabad",0315-4813161,
+party_135,Mr. Anjum Aqeel Khan,PML (N),"Golra Sharif Islamabad G-103, Parliament Lodges Islamabad","0322-5112700,0333-5697799",
+party_135,Mr. Tariq Fazal Chudhary,PML (N),"Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad Farm House No. 42, Chak Shahzad Agro Farms St.#15 Park Road, lslamabad",0300-8504949,
+party_135,Raja Khurram Shahzad Nawaz,PML (N),"House No, 648, St. # 70, l-8/3, lslamabad",0336-5006687,
+party_135,Sheikh Aftab Ahmad,PML (N),"House No, 1579 Mohallah Cantt. Board Office Attock Cantt E-107, Parliament Lodges, Islamabad",0300-5670054,
+party_135,Malik Sohail Khan,PML (N),"Kamrial Tehsil Pindi ghaib District Attock Family Suite No. 20, Government Hostel, Islamabad",0300-8412841,
+party_135,Raja Osama Sarwar,PML (N),"P.O Khas, Ghora Gali Tehsil Murree District Rawalpindi J-108, Parliament Lodges, Islamabad",0300-5255111,
+party_135,Raja Qamar Ul Islam,PML (N),"Village Bakhral, Tehsil Kallar Syedan District Rawalpindi Family Suite No. 27, Government Hostel, Islamabad.
+House# 99, Street# 6, Gulaez Housing Scheme Phase 3, Rawalpindi",0300-8557646,
+party_135,Mr. Aqeel Malik,PML (N),"Kohistan House, Kohsar Colony G.T Road Texila Rawalpindi H-105, Parliament Lodges, Islamabad",0310-2000063,
+party_135,Mr. Ibrar Ahmed,PML (N),"Hadiya Rusma Khan, Golra Shareef, Islamabad A-10, Parliament Lodges, Islamabad",0321-8507138,
+party_135,Mr. Muhammad Hanif Abbasi,PML (N),"H.No,56-E, Satellite Town Rawalpindi H-204, Parliament Lodges, Islamabad",0300-8550132,
+party_135,Mr. Danyal Chaudhary,PML (N),"Chaklala Scheme.3, Wallayat Khan Road, Rawalplindi",0345-8501502,
+party_135,Maj. (R) Tahir Iqbal,PML (N),"Village Jand Awan, Tehsil & District Chakwal House No.39-A, Street No.1, Shah Allah Ditta, Islamabad",0332-5240106,
+party_135,Sardar Ghulam Abbas,PML (N),"PO Khas, Kot Churdhirian Tehsil Talagang District Chakwal F-206, Parliament Lodges, Islamabad",0333-5818454,
+party_135,Mr. Bilal Azhar Kayani,PML (N),"P.O Khas,Badlote, Tehsil dina District Jhelum A-302, Parliament Lodges, Islamabad",0300-5556627,
+party_135,Chaudhary Farrukh Altaf,PML (N),"H.No. B-14, Civil Line, Jhelum G-205, Parliament Lodges, Islamabad. House No. 129-A, Street No. 10, E-7, Islamabad",0300-8510510,
+party_135,Choudhary Naseer Ahmed Abbas,PML (N),"Village Sidh, Tehsil Kharian District Gujrat H-309, Parliament Lodges, Islamabad",0300-8528585,
+party_135,Mr. Nasir Iqbal Bosal,PML (N),"Toba Mank Mian, Bosal, Sakhar Tehsil Malakwal, District Mandi Bahauddin J-410, Parliament Lodges, Islamabad",0301-8455110,
+party_135,Chaudhry Armghan Subhani,PML (N),"Dak Khana Khas Wario Tehsil & Distt. Sialkot H-109, Parliament Lodges, Islamabad",0300-8614123,
+party_135,Khawaja Muhammad Asif,PML (N),"Mahmood Ghaznavi Road House # 118 Sialkot Cantt. F-301, Parliament Lodges, Islamabad",0300-8440640,
+party_135,Mr. Ali Zahid,PML (N),"169-C, Alauddin Road Lahore Cantt. E-108, Parliament Lodges, Islamabad",0301-2417777,
+party_135,Syeda Nosheen Iftikhar,PML (N),"Village Alo Mahan Tehsil Daska District Sialkot J-205, Parliament Lodges, Islamabad",-,
+party_135,Mr. Anwar-ul-Haq Chaudhary,PML (N),"Norang Abad, Dak Khana Khas Shabar Garh, District Narowal. F-110, Parliament Lodges, Islamabad",0300-7760048,
+party_135,Mr. Ahsan Iqbal Chaudhary,PML (N),"lqbal Manzal Jassar Bypass, Narowal House 9, Street # 67, G-6/4, Islamabad",0300-5012345,
+party_135,Chaudhry Mahmood Bashir Virk,PML (N),"House No. 50-DC Road Gujranwala A-210, Parliament Lodges, Islamabad",0300-6420940,
+party_135,Mr. Zulfiqar Ahmad,PML (N),"Dhing Wali Eminabad, Tehsil Kamoke, District Gujranwala",-,
+party_135,Mr. Shahid Usman,PML (N),"Street Haji lbrahim Wali , Gulshan abad, Gujranwala J-301, Parliament Lodges, Islamabad",0321-7418483,
+party_135,Mr. Azhar Qayyum Nahra,PML (N),Nahra House Hafiz Abad Road Nowshera Virkan District Gujranwala,-,
+party_135,Mr. Mukhtar Ahmad Malik,PML (N),"Bherth Sherazi Tehsil Bherth District Sargodha G-101, Parliament Lodges, Islamabad",0300-8450392,
+party_135,Mr. Zulfiqar Ali Bhatti,PML (N),"Bhatti House, 49 Tail, Bhatti Medical Complex, Sargodha F-306, Parliament Lodges, Islamabad","0300-8603103,0301-8606333",
+party_135,Malik Shakir Bashir Awan,PML (N),"3-A Civil Lines, Jauharabad, District Khushab F-205, Parliament Lodges, Islamabad","0300-6079924, 0301-6542429",
+party_135,Sardar Rashid Akbar Khan,PML (N),"Nawani House Dak khana Shahani Nawani Tehsil & District Bakhar E-301, Parliament Lodges, Islamabad.",0300-9476680,
+party_135,Mr. Qaiser Ahmed Sheikh,PML (N),"Ragiwali Chiniot 188-C, KDA-1, Off Karsaz Road, Karachi G-510, Parliament Lodges, Islamabad.","0333-4092693, 021-35612224",
+party_135,Ch. Muhammad Shahbaz Babar,PML (N),"Karmanawali Haweli Sharif abad, P.O Khas, Chak # 467, Tehsil Samandri District Faisalabad. E-103, Parliament Lodges, Islamabad",0300-8220184,
+party_135,Mr. M Junaid Anwar Chaudhry,PML (N),"Alhabib Factory, Shorkot Road, Toba Tek Singh J-212, Parliament Lodges, Islamabad",0321-4781478,
+party_135,Dr. Shezra Mansab Ali Khan Kharal,PML (N),"Kharal House, Mohalla Rai Mansab Ali Khan, Nankana Sahib F-408, Parliament Lodges, Islamabad",-,
+party_135,Mr. Ahmad Atteeq Anwer,PML (N),"P.O Muridke Nangal Kaswala Tehsil Muridke, District Sheikhupura J-303, Parliament Lodges, Islamabad.",0345-5355522,
+party_135,Rana Tanveer Hussain,PML (N),"318, Upper Mall Lahore E-203, Parliament Lodges, Islamabad.",0300-8442255,
+party_135,Mr. Muhammad Hamza Shahbaz Sharif,PML (N),"180-H Block Model Town Lahore F-211, Parliament Lodges, Islamabad.",0321-8484645,
+party_135,Mr. Ali Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-402, Parliament Lodges, Islamabad",0300-4024900,
+party_135,"Sardar Ayaz Sadiq, Speaker National Assembly",PML (N),"90-B Sardar Street, Sardar Trust Eye Hospital, Allama Iqbal Road, Garhi Shahu, Lahore 17, Justice Sardar Iqbal Road, Gulberg-V, Lahore C-202, Parliament Lodges, Islamabad",-,
+party_135,Mr. Waseem Qadir,PML (N),"60 Chah miran Road Faizbagh Lahore F-402, Parliament Lodges, Islamabad","0321-4097273, 0324-9416373",
+party_135,Mian Muhammad Shehbaz Sharif,PML (N),"House # 96-H, Model Town, Lahore",-,
+party_135,Rana Mubashar Iqbal,PML (N),P.O Box 4C-27C Khayaban Amin Lahore. 30-B Old MNA Hostel,0300-4007775,
+party_135,Mr. Muhammad Afzal,PML (N),"Samsani Khoi, Johar Town, Lahore. C-203, Parliament Lodges, Islamabad.",-,
+party_135,Malik Saif-ul-Malook Khokhar,PML (N),"Khokhar Ayub Chowk Expo Center Johar Town Lahore H-202, Parliament Lodges, Islamabad.",0300-8492690,
+party_135,Mr. Attaullah Tarar,PML (N),"456 G-3, Johar Town, Lahore G-201, Parliament Lodges, Islamabad.",0323-4444082,
+party_135,Mian Muhammad Nawaz Sharif,PML (N),"House No. 180-181 H Model Town Lahore H-306, Parliament Lodges, Islamabad.",-,
+party_135,Mr. Saad Waseem Sheikh,PML (N),"Main Circular Road Beron Mori Gate, Kasur C-102, Parliament Lodges, Islamabad.",-,
+party_135,Mr. Rasheed Ahmad Khan,PML (N),"P.O Dostpura, FatehPur, Tehsil & District Kasur. E-106, Parliament Lodges, Islamabad.",032-38566666,
+party_135,Rana Muhammad Hayat Khan,PML (N),"Gala Mandi Ward # 01, Phool Nagar Tehsil Patoki District Kasur. A-101, Parliament Lodges, Islamabad",0333-4231155,
+party_135,Mr. Nadeem Abbas,PML (N),"House # 1, D-Block Model Cooperative Housing Society Okara. E-111, Parliament Lodges, Islamabad",0300-6959550,
+party_135,Mr. Riaz Ul Haq,PML (N),"14-CModel Cooperative Housing Society Okara A-103, Parliament Lodges, Islamabad.","0300-5113380, 0300-4298829",
+party_135,Mr. Muhammad Mueen Wattoo,PML (N),"Jamal Kot P.O Khas Tehsil Depalpur District Okara J-307, Parliament Lodges, Islamabad","0300-4002334, 0302-9848678",
+party_135,Mr. Ahmad Raza Maneka,PML (N),"P.O Pir Ghani District & Tehsil Pak Patan E-304, Parliament Lodges, Islamabad",0300-8452073,
+party_135,Rana Iradat Sharif Khan,PML (N),"House No. 64, Mohallah Gulshan Iqbal Colony Arif Wala District Pakpatan. H-312, Parliament Lodges, Islamabad",0345-8446949,
+party_135,Syed Imran Ahmad Shah,PML (N),"Sadaat Manzil Nai Abadi Sahiwal Suit No. 21, old MNA Hostel","0322-7007000, 0321-8290127",
+party_135,Mr. Muhammad Raza Hayat Harraj,PML (N),"31-D, New Muslim Town Lahore. J-304, Parliament Lodges, Islamabad",0333-5211786,
+party_135,Mr. Muhammad Khan Daha,PML (N),"Daha House old Khanewal House No. 466 Khanewal E-109, Parliament Lodges, Islamabad",-,
+party_135,Choudhary Iftikhar Nazir,PML (N),"House # 13, Block # 3, Jahaniyan District Khaniwal. J-404, Parliament Lodges, Islamabad",0342-9111111,
+party_135,Rana Muhammad Qasim Noon,PML (N),"Shah Muhammad Ali Wala Basti Mithu Sharki Tehsil Shujabad, Multan. C-407, Parliament Lodges, Islamabad",0323-5741457,
+party_135,Mr. Abdul Rehman Khan Kanju,PML (N),P/O Ameer Pur Sadat Ali Pur Kanju Tehsil Kahror Pacca District Lodhran,-,
+party_135,Mr. Khan Muhammad Saddique Khan Baloch,PML (N),"Basti Haweli Naseer Khan P.O Khas, Haweeli Naseer Khan Tehsil and District Lodhran. A-401, Parliament Lodges, Islamabad",0300-9680322,
+party_135,Mr. Sajid Mehdi,PML (N),"16-Block Borewalla, District Vehari. E-102, Parliament Lodges, Islamabad",0300-8448984,
+party_135,Begum Tehmina Daultana,PML (N),"38-B Grain Market Vehari J-201, Parliament Lodges, Islamabad",-,
+party_135,Mr. Muhammad Abdul Ghaffar Watto,PML (N),"P/O Mecleod Gunj Khola Mirzeka Tehsil Minchanabad District Bahawalnagar J-508, Parliament Lodges, Islamabad",0300-7580567,
+party_135,Mr. Alam Dad Laleka,PML (N),"Joyia House Haroonabad District Bahawalnagar. J-204, Parliament Lodges, Islamabad",0300-4542094,
+party_135,Mr. Ehsan-ul-Haq Bajwa,PML (N),"Bajwa House 13-G Road Chishtian. J-412, Parliament Lodges, Islamabad",0307-7474174,
+party_135,Mian Riaz Hussain Pirzada,PML (N),"Village Sheikhwahan Tehsil Khairpur Tami wali District Bahawalpur H-409, Parliament Lodges, Islamabad",0300-5007649,
+party_135,Makhdoom Syed Sami-ul-Hassan Gillani,PML (N),"Makhdoom House Oposite Gate Boys School Ouch Sharif Tehsil Ahmed Pur, District Bahawalpur E-104, Parliament Lodges, Islamabad.",0300-8689998,
+party_135,Mr. Muhammad Usman Awaisi,PML (N),"Khanq Sharif Dakhana Khas, Bahalpur F-303, Parliament Lodges, Islamabad.",0300-5200890,
+party_135,Malik Muhammad Iqbal,PML (N),"Basti Fair Abad Multan Road Bahawalpur F-102, Parliament Lodges, Islamabad",0322-6845555,
+party_135,Mr. Muhammad Azhar Khan Leghari,PML (N),"P.O Khas Rahimabad Tehsil Sadiq Abad District Rahim Yar Khan G-305, Parliament Lodges, Islamabad.",0300-8446525,
+party_135,Mr. Aamir Talal Khan,PML (N),"Gopang Bairor circular road near boys degree college Ali pur, District Muzaffar Garh. G-105, Parliament Lodges, Islamabad.",0321-2222174,
+party_135,Mr. Abdul Qadir Khan,PML (N),"Bahader Garh House, Chowk Chorhata, Dera Ghazi Khan. H-304, Parliament Lodges, Islamabad",0300-6785499,
+party_135,Sardar Awais Ahmad Khan Leghari,PML (N),"BMP Post ander Pahard Fort Minro P.O Khas D.G, Khan",-,
+party_135,Mr. Ammar Ahmad Khan Leghari,PML (N),"BMP Post Andar Sector Pahar P.O khas D.G Khan A-309, Parliament Lodges, Islamabad.",0333-5441111,
+party_135,Mr. Hafeez-ur-Rehman Khan Drishak,PML (N),"Dreshak House Kot Mithan Tehsil,District Rajanpur E-404, Parliament Lodges, Islamabad",0345-8470333,
+party_135,Mr. Shamsher Ali Mazari,PML (N),"Khas Rojhan, District Rajanpur G-207, Parliament Lodges, Islamabad",0300-2800000,
+party_135,Sardar Muhammad Yaqoob Khan Nasar,PML (N),"House No. 40 Street No, 27 Sector F-10/1 islamabad E-412, Parliament Lodges, Islamabad",0333-7777757,
+party_135,Mian Khan Bugti,PML (N),"P.O Box Mat, Sui, Thoni, Tehsil Sui, District Dera Bugti G-410, Parliament Lodges, Islamabad",0345-8888779,
+party_135,Mir Khan Muhammad Jamali,PML (N),"Khan Garh Jamall, Mohallah Ward No. 24 Dera Allah Yar, Tehsil Jhat Phat, District Jaferabad H-308, Parliament Lodges, Islamabad",0347-2527590,
+party_135,Mr. Jam Kamal Khan,PML (N),"Khaiban E Ameer Khusro Phase # 7, Extention DHA House No. 18, Karachi E-409, Parliament Lodges, Islamabad",0345-2388063,
+party_135,Haji Jamal Shah Kakar,PML (N),"P.O Zob Shahab Zai, Tehsil & District Zob Government Hostel No. 15",0300-5556614,
+party_135,Ms. Shaista Khan,PML (N),"P.O Khula Butt Town Ship Jutti Pind, Tehsil & District Haripur Family Suite Postal Adress No. 05, Government Hostel, Islamabad",-,
+party_135,Ms. Ghazala Anjum,PML (N),"Rathini Koghuzi Lower Chitral Family Suite No. 46, Government Hostel, Islamabad",-,
+party_135,Ms. Shaheen,PML (N),"Tora Banda, P.O Palo Dehri, Tehsil Rustam, District Mardan Family Suite No. 02, Government Hostel, Islamabad.",-,
+party_135,Ms. Samar Haroon Bilour,PML (N),"House No. 151, Bilour Town, P/O Yaka Toot, Mohallah Saleem Abad, Peshawar",-,
+party_135,Ms. Saeeda Jamshid,PML (N),"Sha Melat Zarefy, Shergarh, Tehsil Takht Bhai, District Mardan",-,
+party_135,Ms. Tahira Aurangzeb,PML (N),"House No. DD/46, Mohallah Shamsabad Murree Road Rawalpindi A-303, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shaista Pervaiz,PML (N),"House # 142, E-1 Gulberg III, Lahore C-404, Parliament Lodges, Islamabad",-,
+party_135,Ms. Muneeba Iqbal,PML (N),"House V, P.O Rasoolpur Tarer District Hafizabad. H-310, Parliament Lodges, Islamabad",-,
+party_135,Ms. Nuzhat Sadiq,PML (N),"12-Egerton Road, Lahore House # 213, St. # 33, F-10/1 Islamabad.",-,
+party_135,Ms. Musarrat Asif Khawaja,PML (N),"Mehmood Ghaznavi Road House # 118, Sialkot Cantt. F-302, Parliament Lodges, Islamabad.",-,
+party_135,Ms. Seema Mohi ud Din Jameeli,PML (N),"House # 406, St # 34, I-8/2, Islamabad F-105, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shaza Fatima Khawaja,PML (N),"118-Mehmood Ghaznavi Road, Sialkot Cantt. A-409, Parliament Lodges, Islamabad",-,
+party_135,Ms. Romina Khurshid Alam,PML (N),"Romina K. Alam C/o Tanvir K. Alam Islam Colony Gali No. 1, Sialkot Road, Gujrat F-309, Parliament Lodges, Islamabad",-,
+party_135,Ms. Wajiha Qamar,PML (N),"Daira Javed Qamar, Mohallah Abkari, Shakkar Garh, District Narowal G-301, Parliament Lodges, Islamabad",-,
+party_135,Ms. Zeb Jaffar,PML (N),"House # 16, St. # 60, F6/3, Islamabad Family Suite No. 35, Government Hostel, Islamabad",-,
+party_135,Ms. Kiran lmran Dar,PML (N),"St. # 14, Fateh Sher Road Mozang. J-302, Parliament Lodges, Islamabad",-,
+party_135,Ms. Zahra Wadood Fatemi,PML (N),"H. No. 2, Hussain Road, Bani Gala, Islamabad J-310, Parliament Lodges, Islamabad",-,
+party_135,Ms. Asia Naz Tanoli,PML (N),"Lala Rukh Colony Eid Gah Road, House # 111-B Wah Cantt. Tehsil Taxila District Rawalpindi.",-,
+party_135,Ms. Saba Sadiq,PML (N),"House # 187, Mohallah Gulshan block Alam Iqbal Town, Lahore. H-411, Parliament Lodges, Islamabad",-,
+party_135,Ms. Farah Naz Akbar,PML (N),"Baigo Khal, Dak Khana Khas, Lucki Marwat J-210, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shahnaz Saleem Malik,PML (N),"House # 02, Block-B, Khayaban-E, Serwar, DG Khan F-103, Parliament Lodgs, Islamabad",-,
+party_135,Ms. Zainab Mehmood Baloch,PML (N),"House No.122, Block C-1, Sector A Engineers Town, Defence Road, Lahore",-,
+party_135,Ms. Tamkeen Akhtar Niazi,PML (N),"Mohalla Chah Khan Bahadar Sultan Khan, balo Khail Road Mianwali House No. 240, St 54, I-8/3 Islamabad",-,
+party_135,Ms. Saira Tarar,PML (N),"P. O Khas, Kolo Tarar Tehsil & District Hafizabad J-211, Parliament Lodges, Islamabad",-,
+party_135,Ms. Huma Akhtar Chughtai,PML (N),"House No.18, Range Road, Westridge-III, Rawalpindi Cantt.",-,
+party_135,Ms. Mah Jabeen Khan Abbasi,PML (N),Dak Khana Anayati Sardar Pur Tehsil Khairpur District Bahawalpur,-,
+party_135,Ms. Gulnaz Shahzadi,PML (N),"Dubarji Mallian Dak Khana Fateh Garh, Daska Road Sialkot G-102, Parliament Lodges, Islamabad",-,
+party_135,Ms. Shamaila Rana,PML (N),"House # E-504, Street # 2, Mohalla Nadrabad Badian Road Lahore Cantt.",-,
+party_135,Ms. Shazia Farid,PML (N),"Mohallah Cheema Aroop Dak Khana Khas Tehsil & District Gujranwala Family Suite No. 29, Government Hostel, Islamabad",-,
+party_135,Ms. Syeda Amnah Batool,PML (N),"House # 337, Sector A, Street # 8, DA Phase # 6, Lahore",-,
+party_135,Ms Rabia Naseem Farooqi,PML (N),"House No. 101-D, Street No. 8, Phase-I DHA Lahore Cantt.",-,
+party_135,Ms. Erum Hamid Hameed,PML (N),"House No 16A, Block No 25, Sargodha",-,
+party_135,Ms. Kiran Haider,PML (N),"House # 3-7/20 Mohallah Einvdin Quetta Family Suite No. 42, Government Hostel, Islamabad",-,
+party_135,Ms. Akhtar Bibi,PML (N),"Ward No. 2, Ismail Bangulzai Dera Murad Jamali District Naseer Abad Balochistan. J-10, Parliament Lodges, Islamabad",-,
+party_135,Kesoo Mal Kheal Das,PML (N),"Mohalla Danani, Thana Bola Khan District Jamshoro E-202, Parliament Lodges, Islamabad",-,
+party_135,Dr. Darshan,PML (N),"Dabhana Mir Pur Methelo Tehsil Mirpur Methelo, District Gotki E-401, Parliament Lodges, Islamabad",-,
+party_135,Nelson Azeem,PML (N),"Mohalla Mission Daska, District Sialkot H-401, Parliament Lodges, Islamabad",-,
+party_135,Isphanyar M. Bhandara,PML (N),"Murree Brewery Estate National Park Road, House # 1, Rawalpindi Family Suite No. 01, Government Hostel, Islamabad",-,
+party_135,Ms. Neelam,PML (N),"Village Muhammad Hayat Post Office Umerkot Gapno, Tehsil & District Umerkot H-09, Parliament Lodges, Islamabad",-,
+party_136,Mr. Fateh Ullah Khan,PPPP,"Mian Khel House near Besahki Ground Circular Road Dl Khan City C-107, Parliament Lodges Islamabad","0333-9916661, 0346-7862332",
+party_136,Raja Pervez Ashraf,PPPP,"Sangar House Mohree Raigan, Kauntrilla, Gujar Khan F-202, Parliament Lodges, Islamabad",-,
+party_136,Syed Ali Qasim Gillani,PPPP,"Mohallah Gillani House Gous-ul-Azam Road, Qadirpur Raan Town , Tehsil Multan Saddar District Multan",-,
+party_136,Syed Ali Musa Gilani,PPPP,"Gilani House, House# 1, Mohalla Ghous-ul-Azam Road, Multan A-208, Parliament Lodges, Islamabad",0321-3333122,
+party_136,Syed Abdul Kadir Gillani,PPPP,"House # 82, St # 18. Phase-III, DHA Lahore. E-306, Parliament Lodges, Islamabad",0321-5711111,
+party_136,Syed Murtaza Mahmud,PPPP,"House No.101 B, Model Town, Lahore Jamal Din Wali Estate, Sadiqabad, Rahimyar Khan F-106, Parliament Lodges, Islamabad",0333-4112299,
+party_136,Makhdoom Tahir Rashid Ud Din,PPPP,Rahim Yar Khan,-,
+party_136,Syed Mustafa Mehmood,PPPP,"House No. 101-B, Model Town, Lahore J-110, Parliament Lodges, Islamabad.",0345-4444034,
+party_136,Nawabzada Iftikhar Ahmed Khan Babar,PPPP,"Kothi Nawab Sahib, GT Road, Tehsil and District Muzaffargarh. E-311, Parliament Lodges, Islamabad.",0333-6035503,
+party_136,Mr. Aijaz Hussain Jakhrani,PPPP,"Jakhrani House, Mukitarkari Road, Jacobabad Sindh H-302, Parliament Lodges, Islamabad",0300-5551905,
+party_136,Mr. Ali Jan Mazari,PPPP,"Mazari House, Colony No. 1, Deramore Kashmore G-409, Parliament Lodges, Islamabad",0333-3377775,
+party_136,Mir Shabbir Ali Bijarani,PPPP,"Karam Pur Tehsil Tagrani District Kashmore H-201, Parliament Lodges, Islamabad",0300-2816959,
+party_136,Mr. Muhammad Shaharyar Khan Mahar,PPPP,"P.O Khas Wazirabad Taluka Lakhi Dist: Shikarpur A-407, Parliament Lodges, Islamabad",0300-8287103,
+party_136,Mr. Bilawal Bhutto Zardari,PPPP,"Naudero House, Neudero Taluka, Ratodero, District Larkana Zardari House St. 19, F-8, Islamabad",-,
+party_136,Mr. Nazir Ahmed Bhugio,PPPP,"Muhalla Bughio P.O Khas, Gudd Taluka Bakrani District Larkana C-207, Parliament Lodges, Islamabad","0333-2324212,0300-2924212",
+party_136,Mr. Khurshed Ahmed Junejo,PPPP,"Village Dhamrah, P.O. Dhamra, Dhamrah Taluka/District Larkana J-203, Parliament Lodges, Islamabad",0300-3412966,
+party_136,Mir Amer Ali Khan Magsi,PPPP,"Sardar Mahallah Jhall Magsi C-104, Parliament Lodges, Islamabad.",0333-2828281,
+party_136,Mr. Khalid Ahmed Khan Lund,PPPP,"Khalid Abad P.O Jarwar Gher kun Mirpur Mathelo District Ghotki. A-104, Parliament Lodges, Islamabad.",0300-0988888,
+party_136,Mr. Ali Gohar Khan Mahar,PPPP,"Village Khan Sarh Sharif P.O Khanpur Mahraj Khan Garh. F-201, Parliament Lodges, Islamabad",0321-7555555,
+party_136,Mr. Nauman Islam Shaikh,PPPP,"H# 416-2C, Mohalla Upper Queens Road Sukkur H-212, Parliament Lodges, Islamabad","0313-7111111, 0331-7111111",
+party_136,Syed Khursheed Ahmed Shah,PPPP,"Professor Housing Society, Senator Imdad Awan, Raod, Sukkur","0333-7101623, 0334-7102222",
+party_136,Dr. Nafisa Shah,PPPP,"Jillani Mohallah Khairpur Mir E-212, Parliament Lodges, Islamabad",-,
+party_136,Pir Syed Fazal Ali Shah Jillani,PPPP,"Rani Pur P.O Tehsil Sobhodero District Khairpur J-202, Parliament Lodges, Islamabad","0333-5299323, 0313-3377700",
+party_136,Syed Javed Ali Shah Jillani,PPPP,"Jillani House Khairpur C-406, Parliament Lodges, Islamabad",0301-3008777,
+party_136,Syed Abrar Ali Shah,PPPP,"Syed Mohalla Dak Khana Aqil Shah (Halani) Tehsil Mehrab Pur, District Noshehro Feroz A-205, Parliament Lodges, Islamabad","0300-3235789, 0345-5922222",
+party_136,Mr. Zulfiqar Ali Behan,PPPP,"P.O. Dheeran Taluka Moro District Noshero Feroze, Sindh C-205, Parliament Lodges, Islamabad","0322-2022225, 0300-2022225",
+party_136,Ms. Aseefa Bhutto Zardari,PPPP,"House No. 03, Block-01, Zardari House, Housing Society Nawab Shah, District Shaheed Benazirabad Zardari House St # 19, F-8, Islamabad",-,
+party_136,"Syed Ghulam Mustafa Shah, Deputy Speaker National Assembly",PPPP,"Syed Mohallah, 12 Mehrabpur, P.O Mehrabpur, Taluka Sakrand, District Shaheed Benazirabad C-103, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shazia Marri,PPPP,"Raees Mohalla, Berani, District Sanghar, Sindh E-210, Parliament Lodges, Islamabad",-,
+party_136,Mr. Salahuddin Junejo,PPPP,"Village Sanjar Khan Junejo, Daak Khana Tando Adam, Dadi, Taluka Tando Adam, District Sanqhar C-309, Parliament Lodges, Islamabad",0300-8232227,
+party_136,Pir Aftab Hussain Shah Jilani,PPPP,"Mohallah Pir Colony Jilani House Mirpur Khas E-209, Parliament Lodges, Islamabad",0300-5032333,
+party_136,Mir Munawar Ali Talpur,PPPP,"Dakhana Kot Mirs Deh No. 282, Tehsil Kot Ghulam Muhammad, District Mirpurkhas. E-208, Parliament Lodges, Islamabad","0334-0202466, 0300-2381624",
+party_136,Saba Talpur,PPPP,"Sindhi Muslim Housing Society, House No.A-110, Qasimabad, District Hyderabad",-,
+party_136,Pir Ameer Ali Shah Jeelani,PPPP,"Dargah Sharif Noor Mohammad Shah P.O Kamaro Sharif, Lakhari Tehsil Tando Allahyar F-109, Parliament Lodges, Islamabad",0300-3003007,
+party_136,Dr. Mahesh Kumar Malani,PPPP,"Malani House, Brahman Mohalla Mithi, District Thaarparkar J-406, Parliament Lodges, Islamabad.",0333-2645456,
+party_136,Makhdoom Jamil uz Zaman,PPPP,"Makhdoom House Hala, District Matiari, Sindh C-209, Parliament Lodges, Islamabad",0300-0122193,
+party_136,Mr. Zulfiqar Sattar Bachani,PPPP,"Bachani House Near Sattar Petrol Pump Muhallah Patoli Tando Allahyar Taluka & District Tando Allahyar E-201, Parliament Lodges, Islamabad",0300-8251299,
+party_136,Syed Hussain Tariq,PPPP,"House No.79-A, Unit 3, Latifabad, Haiderabad J-311, Parliament Lodges, Islamabad",0300-3055166,
+party_136,Syed Naveed Qamar,PPPP,"14-F, Block 4, Kehkashan, Clifton, Karachi. C-305, Parliament Lodges, Islamabad.",0300-5000222,
+party_136,Mir Ghulam Ali Talpur,PPPP,"Ward No 01 Mohallah Mir, Tando Ghulam Ali Tehsil Matli District Badin J-309, Parliament Lodges, Islamabad",0302-2714747,
+party_136,Haji Rasool Bux Chandio,PPPP,"Village Haji Sobho Khan Chandio P.O Tando M. Khan, Kodrio Tehsil Tando Ghulam Haider, District T.M Khan. A-110, Parliament Lodges, Islamabad",0300-8377097,
+party_136,Syed Ayaz Ali Shah Sheerazi,PPPP,"Village Syedpur Taluka and District Sujawal H-203, Parliament Lodges, Islamabad","0300-2400032, 0300-7741111",
+party_136,Mr. Sadiq Ali Memon,PPPP,"Deh Dhand Shakrani P.O & Tehsil Ghora Bari District Thatha F-204, Parliament Lodges, Islamabad",0300-8285257,
+party_136,Malik Asad Sikandar,PPPP,"Mohalla Malik House Kotri, District Jamshoro H-101, Parliament Lodges, Islamabad","0306-0999999, 0345-0999999",
+party_136,Mr. Irfan Ali Leghari,PPPP,"Kot Village Parya P.O Seeta Road Baghana Tehsil KN Shah, District Dadu G-104, Parliament Lodges, Islamabad",0345-3858178,
+party_136,Mr. Rafiq Ahmed Jamali,PPPP,"P.O Bhawalpur, Tehsil Johi District Dadu A-203, Parliament Lodges, Islamabad",0337-8651786,
+party_136,Jam Abdul Karim Bijar,PPPP,"Jam Murad Ali Khan Jokhio Goth house No. 23 dahkana Murad Memon Goth Tehsil, District Malir Karachi G-107, Parliament Lodges, Islamabad",0345-4502010,
+party_136,Syed Rafiullah,PPPP,"House No. 647, Street No. 16, Askari 5, Malir Cantt Gujro, Karachi G-303, Parliament Lodges, Islamabad","0315-3511721, 0300-3111786",
+party_136,Mr. Abdul Hakeem Baloch,PPPP,"C-60 Tipu Sultan Society Opposite Malir Cantt Karachi Family Suite No.31, Govt. Hostel, Islamabad",0302-2645830,
+party_136,Mr. Asad Alam Niazi,PPPP,"Dak Khana Khas, Ahmed Khan Wala Tehsil & District Mianwali J-512, Parliament Lodges, Islamabad",0300-8281313,
+party_136,Sardar Nabil Ahmed Gabol,PPPP,"Goth Sardar Nabil Gabol P.O Taku Baran Thana Bolan Khan, District Jamshoro. C-204, Parliament Lodges, Islamabad",0321-5555246,
+party_136,Mirza Ikhtiar Baig,PPPP,"House # 73, St. # 24, Khayaban Muslim Phase-6 DHA Karachi H-210, Parliament Lodges, Islamabad",0321-8229373,
+party_136,Mr. Abdul Qadir Patel,PPPP,"C-1/IV Maymar Lake view appartments Clifton Block-5, Karachi. Government Hostel Old No. 16.",-,
+party_136,Malik Shah,PPPP,"P.O Khas, Lashkar Aab Tehsil Walbandin, District Chaghi E-312, Parliament Lodges, Islamabad",0333-7819191,
+party_136,Nawabzada Mir Jamal Khan Raisani,PPPP,"Muhallah Raisani House Raisani Road Quetta E-406, Parliament Lodges, Islamabad",0333-8000079,
+party_136,Ms. Asma Arbab Alamgir,PPPP,"Arbab House, University Road Jhangirabad Tehkal Bala, Pesawar Arbab House No. 2, Street No. 26, Parveen Shakir Road F-7/2, Islamabad",-,
+party_136,Ms. Naima Kanwal,PPPP,"Muslim Abad, Post Office, Saeed Abad, Dera Ismail Khan Family Suite No. 14, Government Hostel, Islamabad",-,
+party_136,Ms. Hina Rabbani Khar,PPPP,"House No.27, Falcon Enclave, Tufail Road, Lahore Cantt. F-312, Parliament Lodges, Islamabad",-,
+party_136,Ms. Samina Khalid Ghurki,PPPP,"House No. 17/1 Block J, Phase 1, Defence Housing Authority Lahore Cantt District Lahore C-105, Parliament Lodges, Islamabad",-,
+party_136,Ms. Natasha Daultana,PPPP,"Dera Natasha Daultana, Luddan, District Vehari H-106, Parliament Lodges, Islamabad",-,
+party_136,Ms. Sehar Kamran,PPPP,"Goth Choudhry Muhammad Naseem Arian Deh Sarke Kundi Sinjhoro, District Sanghar Apartment No. 301, Karakoram Appartment, Diplomatic Enclave, Sector G-5, Islamabad",-,
+party_136,Dr. Sharmila Sahiba Faruqui Hashaam,PPPP,"House # F-22, Street No. 1, Mohala Daad Colony Stadium road, Karachi C-408, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shagufta Jumani,PPPP,"House # 701, Mohalla jarar Matiari, District Matairi. E-310, Parliament Lodges, Islamabad",-,
+party_136,Ms. Shahida Rehmani,PPPP,"House # A-17, St. # 512, Block-E, Mohalla Ashraf Compound North Nazamabad H-402, Parliament Lodges, Islamabad",-,
+party_136,Ms. Syeda Shehla Raza,PPPP,"Flat No. A-10, Mohallah Askari Malir 5, Cantt, Gujro, Tehsil & Distirct Karachi A-403, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mahtab Akbar Rashdi,PPPP,"Goth Shah Abad Qamber Road Larkana A-402, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mussarat Rafique Mahesar,PPPP,"P.O Mehair kahi Mahesar Tehsil Mahesar District Dadu G-403, Parliament Lodges, Islamabad",-,
+party_136,Ms. Mahreen Razzaq Bhutto,PPPP,"Jillani Muhallah Khairpur Mirs F-311, Parliament Lodges, Islamabad",-,
+party_136,Dr. Shazia Sobia Aslam Soomro,PPPP,"Nazd Jameh Masjid Soomra House # 349, D Pano Aqil District Sukkur G-401, Parliament Lodges, Islamabad",-,
+party_136,Ms. Naz Baloch,PPPP,"16-G, Abdullah Baloch House, Old Golimar Karachi",-,
+party_136,Ms. Izbal Zehri,PPPP,"Street # Jhaluan House Poo Mohal Khusdar A-01, Parliament Lodges, Islamabad",-,
+party_136,Ramesh Lal,PPPP,"Habib Masjid Road Nand lal House, Shahdad Kot G-212, Parliament Lodges, Islamabad",-,
+party_136,Naveed Aamir,PPPP,"Jeeva Cottage, La Salle colony, Phae-II, Opp Tariq Abad, Rasheed Abad, Multan H-07, Parliament Lodges, Islamabad",-,
+party_136,Mr. Ramesh Kumar Vankwani,PPPP,"Vankwani House, Vankwani Mohalla, Islamkot, District Tharparker H-05, Parliament Lodges, Islamabad",0333-2277370,
+all_members,Mr. Abdul Aleem Khan,MQM,"House # 106, Block-C, Mohallah Unit No. 37, Latifabad District Hyderabad. E-410, Parliament Lodges, Islamabad",0300-3075540,
+all_members,Syed Waseem Hussain,MQM,"H # E/425 Muhala Makhi Narayan Das Gali, Faqir Ka Pir, Hyd E-411, Parliament Lodges, Islamabad",0321-3679090,
+all_members,Ms. Aasia Ishaque Siddiqui,MQM,"House# 22/46 area Model Colony Karachi A-410, Parliament Lodges, Islamabad",-,
+all_members,Mr. Muhammad Jawed Hanif Khan,MQM,"House No. F-50/1 Block-4, Mohalla Clifiten Karachi. J-502, Parliament Lodges, Islamabad.",0334-3471190,
+all_members,Mr. Muhammad Moin Aamer Pirzada,MQM,"House No.A-86, Block 9, Area Yaseen Abad, Federal B Area, Karachi Central F-S. # 44, Government Hostel, Islamabad","0300-8212822, 0333-8888887",
+all_members,Mr. Muhammad Iqbal Khan,MQM,"House # E-56, Block-7 Mohalla Gulshan Iqbal, Karachi F-S. # 28, Government Hostel, Islamabad.",0345-2210445,
+all_members,Mr. Hassaan Sabir,MQM,"H# A-34, Block-2, Gulistan-e-Johar, Karachi East F.S # 26, Government Hostel, Islamabad",0301-8200800,
+all_members,Mr. Sadiq Iftikhar,MQM,"House # 118, St. # 28 Khayaban Rahat Phase- V DHA Kharachi H-301, Parliament Lodges, Islamabad",0322-9056666,
+all_members,Mr. Arshad Abdullah Vohra,MQM,"House No. 79, St. # 7, Khayaban E DHA Phase-VI",0300-8223331,
+all_members,Syed Mustufa Kamal,MQM,"H. No,75 Street 32 Khayaban Sahar Phase 5 Extension DHA Clifton Cant Tahsil/District Karachi South A-102, Parliament Lodges, Islamabad.",0300-8213378,
+all_members,Dr. Muhammad Farooq Sattar,MQM,"House # 268, Pir Ilahi Baksh (PIB) Colony Karachi F-308, Parliament Lodges, Islamabad","0300-5012990, 0314-2170097",
+all_members,Syed Hafeezuddin,MQM,"Tipu Sultan Road House # 247, Mohallah M. Ali Society Karachi Family Suite No. 41, Government Hostel, Islamabad",0300-8229870,
+all_members,Syed Amin-ul-Haque,MQM,"A-26 Roshen Bagh Block 19, F-B Area Karachi. J-501, Parliament Lodges, Islamabad",0300-3643517,
+all_members,Khawaja Izhar-ul-Hassan,MQM,"House no. R-422, Sector 15-A-3 Bufferzone, North Karachi E-408, Parliament Lodges, Islamabad",0301-8263052,
+all_members,Dr. Khalid Maqbool Siddiqui,MQM,"House No. 301, Block 8, F.B, Area, Karachi G-109, Parliament Lodges, Islamabad",0333-2289099,
+all_members,Mr. Ahmed Saleem Siddiqui,MQM,"House No. 9/955, Mohallah Liaqatabad Karachi G-406, Parliament Lodges, Islamabad",0345-3086141,
+all_members,Mr. Farhan Chishti,MQM,"House No. B-12, Block M. Mohallah Lunba Apartment North Nazimabad Karachi Family Suite No. 40, Government Hostel, Islamabad",0333-2222822,
+all_members,Ms. Nikhat Shakeel Khan,MQM,"230- Long Life Houses Block 17 Gulistane- Johar A-405, Parliament Lodges, Islamabad",-,
+all_members,Ms. Sabheen Ghoury,MQM,"House No. B-3099, Mohallah Sarfa Bazar Sukkur H-11, Parliament Lodges, Islamabad",-,
+all_members,Ms. Rana Ansar,MQM,"Apartment No. 27/G Block 27, Street No. 7, Askari 4, Karachi J-207, Parliament Lodges, Islamabad",-,
+all_members,Ms. Sofia Saeed Shah,MQM,"D-09/A, Block-05, Clifton South, Karachi",-,
+all_members,Sanjay Perwani,MQM,"House No.26-A/1 Mohallah Khayaban-e-Tenzeem Phase-V DHA, Karachi, South. House No.6, Parliament Lodges Islamabad.",0300-8246000,
+all_members,Mr. Mohammad Ilyas Choudhary,PML,"Near Orang Abad Road House No. 352 Mohallah Nai Abadi Sarai Alamgir Distt. Gujrat F-210, Parliament Lodges, Islamabad",0345-8473270,
+all_members,Mr. Hussain Ellahi,PML,"Chaudhry Zahoor Ellahi House Circular Road Gujrat, Tehsil & District Gujrat J-101, Parliament Lodges, Islamabad",0300-0777000,
+all_members,Chaudhry Salik Hussain,PML,"House No.9, Street No.72, F-8/3, Islamabad H-102, Parliament Lodges, Islamabad",0322-3000000,
+all_members,Chaudhry Tariq Bashir Cheema,PML,"House No .35-A Satellite Town Bahawalpur F-111, Parliament Lodges, Islamabad",0345-8776222,
+all_members,Ms. Farakh Khan,PML,"House No. 21, St. # 30 F/8-1 Islamabad House # 21, St. # 30 F-8/1, Islamabad",-,
+all_members,Mr. Gul Asghar Khan,IPP,"Mohalla Chaman Abad P.O Khas Adhi Kot Tehsil Noor Pur District Khushab H-405, Parliament Lodges, Islamabad",0300-9800289,
+all_members,Mr. Abdul Aleem Khan,IPP,"1-E Phase-8, X-Park view, DHA Lahore Cantt G-407, Parliament Lodges, Islamabad.","0321-4445664, 0345-8444101",
+all_members,Mr. Mohammad Awn Saqlain,IPP,"23-Ali Block New Garden Town Lahore H-211, Parliament Lodges, Islamabad",0321-5511135,
+all_members,Ms. Munaza Hassan,IPP,"Dera Taj Shahbedian Road Lahore F-404, Parliament Lodges, Islamabad",-,
+all_members,Mr. Muhammad Ijaz Ul Haq,PML (Z),"House # 203/70, Albak Rad Chaing Cross westridge 1, Rawalpindi Cantt. A-408, Parliament Lodges, Islamabad",0321-5555552,
+all_members,Mr. Khalid Hussain Magsi,BAP,"Mohalla Khalid Magsi, P.O Jhal Magsi, District Jhal Magsi G-304, Parliament Lodges, Islamabad",0334-8385566,
+all_members,Mr. Pullain Baloch,NP,"Tasp Tehsil & District Panjgoor. J-107, Parliament Lodges, Islamabad",-,
+all_members,Mr. Amjad Ali Khan,SIC,"PO & Teh Khwaza Khela, Village Babu, Distt. Sawat C-302, Parliament Lodges, Islamabad",0342-9609001,
+all_members,Mr. Saleem Rehman,SIC,"Ajranj Gul rada No. 03, Mingora, Tehsil Babuzai, District Swat H-406, Parliament Lodges, Islamabad",0333-9279679,
+all_members,Mr. Sohail Sultan,SIC,"Naseer Khail Syedo Sharif, Tehsil Baozai, District Swat H-08, Parliament Lodges, Islamabad",0347-9398758,
+all_members,Sahibzada Sibghatullah,SIC,"Village Kotkay, P.O Sahibabad Tehsil Wari, District Dir Upper KPK H-412, Parliament Lodges, Islamabad","0313-8802230, 0342-8802230",
+all_members,Mr. Muhammad Bashir Khan,SIC,"Village Gambir Tehsil Samarbagh, District Lower Dir, KPK J-01, Parliament Lodges, Islamabad",0302-5519355,
+all_members,Mr. Mehboob Shah,SIC,"Village Kotigrom Bala, District Dir G-307, Parliament Lodges, Islamabad",0300-5704044,
+all_members,Mr. Mubarak Zeb,IND,"Gaya Serai, Tehsil Salarzai, Bajaur",-,
+all_members,Mr. Junaid Akbar,SIC,"Moh: Amjad Shaheed Colony P.O Thana,Thana Jadeed ,Tehsil Batkhela District Malakand. J-411, Parliament Lodges, Islamabad",0300-5845411,
+all_members,Mr. Gohar Ali Khan,IND,"Village Daggan District Buner J-308, Parliament Lodges, Islamabad. H.No.14, St#20, F-7/2, Islamaad.",0335-6557531,
+all_members,Mr. Amir Muqam,PML (N),"Chagom P.O Aloch Tehsil Puran District Shangla A-108, Parliament Lodges, Islamabad",0336-5955507,
+all_members,Mr. Muhammad Idrees,PML (N),"Charagh Abad, P.O Komila, Dassu, District Kohistan J-112, Parliament Lodges, Islamabad",0340-5040001,
+all_members,Mr. Muhammad Nawaz Khan,SIC,"Village P.O Biari Ayub Khan, Tehsil and District Battagram G-504, Parliament Lodges, Islamabad","0345-9610009,0300-5274255",
+all_members,Sardar Muhammad Yousaf Zaman,PML (N),"Sardar House near Post Graduate Collage, Akhtarabad Tehsil and District Mansehra C-201, Parliament Lodges, Islamabad",0315-4813161,
+all_members,Mr. Shahzada Muhammad Gushtasap Khan,SIC,"Sum Elahi Mang, Tehsil & District Mansehra",03125556555,
+all_members,Mr. Ali Asghar Khan,IND,"Kutchery Road, House No 1, Abbottabad J-312, Parliament Lodges, Islamabad","0300-8565279,0336-0000015",
+all_members,Mr. Ali Khan Jadoon,SIC,"Jadoon House, Mansehra Road Abbottabad A-07, Parliament Lodges, Islamabad",0345-8522234,
+all_members,Mr. Asad Qaiser,SIC,"Village Marghuz Tehsil & District Swabi Khyber A-207, Parliament Lodges, Islamabad",0346-3111114,
+all_members,Mr. Shahram Khan,SIC,"Mohalla Babikhel, P.O. Khas Tarakai, Tehsil Rezed, District Swabi",0301-8414888,
+all_members,Mr. Mujahid Ali,SIC,"Saifoor Abad, Dakkhana Paarhoti Mardan J-04, Parliament Lodges, Islamabad",0313-9453107,
+all_members,Mr. Muhammad Atif,SIC,"Fazal Colony Para Moti Bagdad Road Mardan House No. 45, Street # 39, Block F-6/1, Islamabad",-,
+all_members,Mr. Ali Muhammad Khan,SIC,"Village P.O Mathyan, Tehsil Takht Bhai Mardan KPK G-107, Parliament Lodges, Islamabad",0343-9151109,
+all_members,Malik Anwar Taj,SIC,"Mojalla Daryab Korooma Matta Shabqadar, District Charsada J-03, Parliament Lodges, Islamabad",0333-9444409,
+all_members,Mr. Fazal Muhammad Khan,SIC,"Village P.O Sherabad, Tehsil and District Charsada Family Suite No. 11 Government Hostel Islamabad",0300-8586703,
+all_members,Mr. Sajid Khan,SIC,"Dak khana Ghulanai, Ghalfe Khaas, Tehsil Haleemzai District Mohmand Agency H-104, Parliament Lodges, Islamabad",0343-9003001,
+all_members,Mr. Muhammad Iqbal Khan,SIC,"Qoom Malib Deen Khel Tapa Omer Khan Khel Kundy Khajori Bara KPK J-509, Parliament Lodges, Islamabad",0333-6003000,
+all_members,Mr. Noor Alam Khan,JUI (P),"Village and Post Office Haryana Payan, Tehsil and District Peshawar C-108, Parliament Lodges, Islamabad",0333-9179662,
+all_members,Mr. Arbab Amir Ayub,SIC,"Bangla Arbab Dak Khana Azman Payan, Mera Kachori, District & Tehsil Peshawar H-407, Parliament Lodges Islamabad",0300-8580888,
+all_members,Ms. Shandana Gulzar Khan,SIC,"Mashogager Budh Bir Peshawar G-404, Parliament Lodges Islamabad",-,
+all_members,Mr. Sher Ali Arbab,SIC,"Nawab Sahib, Tehkal Bala, Tehsil & District Peshawar Family Suite No. 38 Government Hostel Islamabad",0300-8559383,
+all_members,Mr. Asif Khan,SIC,"362 Ashrafia Colony, St-4 Eid Gah Road , Peshawar J-402, Parliament Lodges Islamabad",0321-9141717,
+all_members,Syed Shah Ahad Ali Shah,SIC,"House # 1165, Khushal Colony, Tehsil & District Noshera A-08, Parliament Lodges Islamabad",0334-8939814,
+all_members,Mr. Zulfiqar Ali,SIC,"Mohalla Miana P.O Pabbi Pashtoon Ghari Tehsil Pabbi Distric Noshehra H-307, Parliament Lodges Islamabad",0323-9201620,
+all_members,Mr. Shehryar Khan Afridi,SIC,"Ghari Risaldar, Hangu Road Kohat A-05, Parliament Lodges Islamabad",0300-5275258,
+all_members,Mr. Yousaf Khan,SIC,"Thal Road, District Hangu Qazi Pump A-09, Parliament Lodges Islamabad",0333-9672488,
+all_members,Mr. Hameed Hussain,MWMP,"Sara Gala Kirman District Kurram H-403, Parliament Lodges Islamabad",0302-8582000,
+all_members,Mr. Shahid Ahmed,SIC,"Khada Bauda, Tehsil Takhat Nasrati District Karak G-206, Parliament Lodges Islamabad",0345-5917470,
+all_members,Mr. Nasim Ali shah,SIC,AlMarkaz ul lslami Dera Road Ghoriwala District Bannu,0342-2223000,
+all_members,Mr. Misbah Uddin,JUI (P),"Eidar Tehsil Meer Ali North Waziristan J-401, Parliament Lodges Islamabad",0319-9064062,
+all_members,Mr. Sher Afzal Khan,SIC,"H-408, Parliament Lodges Islamabad",0312-9885539,
+all_members,Mr. Zubair Khan,SIC,"P.O. Wana Sarki Kot Wana District Waziristan A-04, Parliament Lodges Islamabad",0334-8088828,
+all_members,Mr. Dawar Khan Kundi,SIC,"Kundi Flour Mills, P.O. Bacha Abad Korai, Tehsil and District D.I Khan j-305, Parliament Lodges Islamabad",0300-5799500,
+all_members,Mr. Faisal Amin Khan,SIC,"Al-Amin, College Road, Dera Ismail Khan",03345152307,
+all_members,Mr. Fateh Ullah Khan,PPPP,"Mian Khel House near Besahki Ground Circular Road Dl Khan City C-107, Parliament Lodges Islamabad","0333-9916661, 0346-7862332",
+all_members,Ms. Shaista Khan,PML (N),"P.O Khula Butt Town Ship Jutti Pind, Tehsil & District Haripur Family Suite Postal Adress No. 05, Government Hostel, Islamabad",,
+all_members,Shahida Begum,JUI (P),"Mohalla Syed Khel Lucky Marwat G-208, Parliament Lodges, Islamabad",,
+all_members,Ms. Ghazala Anjum,PML (N),"Rathini Koghuzi Lower Chitral Family Suite No. 46, Government Hostel, Islamabad",,
+all_members,Ms. Shaheen,PML (N),"Tora Banda, P.O Palo Dehri, Tehsil Rustam, District Mardan Family Suite No. 02, Government Hostel, Islamabad.",,
+all_members,Ms. Naeema Kishwar Khan,JUI (P),"Gujar Gari Mardan J-105, Parliament Lodges, Islamabad",,
+all_members,Ms. Asma Arbab Alamgir,PPPP,"Arbab House, University Road Jhangirabad Tehkal Bala, Pesawar Arbab House No. 2, Street No. 26, Parveen Shakir Road F-7/2, Islamabad",,
+all_members,Ms. Naima Kanwal,PPPP,"Muslim Abad, Post Office, Saeed Abad, Dera Ismail Khan Family Suite No. 14, Government Hostel, Islamabad",,
+all_members,Ms. Samar Haroon Bilour,PML (N),"House No. 151, Bilour Town, P/O Yaka Toot, Mohallah Saleem Abad, Peshawar",,
+all_members,Ms. Saeeda Jamshid,PML (N),"Sha Melat Zarefy, Shergarh, Tehsil Takht Bhai, District Mardan",,
